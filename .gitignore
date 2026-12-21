@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+# never commit the Findex microdata or intermediate files
+*.dta
+*.pkl
+*microdata*
+raw/
