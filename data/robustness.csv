@@ -1,0 +1,9 @@
+check,protection,protection_se,pin_change,pin_change_se,exposure,exposure_se,victim,victim_se
+Baseline,28.0,1.3,17.7,0.8,7.9,0.9,-0.7,1.4
+Population weights,32.9,1.8,19.8,1.0,9.0,1.3,0.6,1.9
+Unweighted,27.3,1.2,17.4,0.8,8.2,0.8,-0.5,1.2
+Linear probability model,27.8,1.4,19.2,1.1,8.0,1.0,-0.7,1.2
+Without economy fixed effects,35.1,1.6,19.5,1.3,4.8,2.3,-3.7,1.4
+Smartphone owners only,17.1,0.9,15.7,0.9,6.6,1.0,-0.3,1.3
+Without income control,30.4,1.3,19.3,0.8,8.5,1.0,-0.8,1.3
+Low- and middle-income economies only,28.0,1.3,18.0,0.8,8.1,0.9,-0.6,1.4

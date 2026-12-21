@@ -1,0 +1,1181 @@
+economy,iso3,region,outcome,educ,rate,n
+Argentina,ARG,Latin America & Caribbean (excluding high income),protection,1,59.97,149
+Argentina,ARG,Latin America & Caribbean (excluding high income),protection,2,86.04,647
+Argentina,ARG,Latin America & Caribbean (excluding high income),protection,3,89.6,96
+Argentina,ARG,Latin America & Caribbean (excluding high income),protection,0,81.05,892
+Bangladesh,BGD,South Asia,protection,1,20.94,338
+Bangladesh,BGD,South Asia,protection,2,59.1,424
+Bangladesh,BGD,South Asia,protection,3,86.68,23
+Bangladesh,BGD,South Asia,protection,0,47.83,785
+Belize,BLZ,Latin America & Caribbean (excluding high income),protection,1,52.84,192
+Belize,BLZ,Latin America & Caribbean (excluding high income),protection,2,72.76,179
+Belize,BLZ,Latin America & Caribbean (excluding high income),protection,3,75.02,65
+Belize,BLZ,Latin America & Caribbean (excluding high income),protection,0,64.66,436
+Benin,BEN,Sub-Saharan Africa (excluding high income),protection,1,35.24,450
+Benin,BEN,Sub-Saharan Africa (excluding high income),protection,2,72.72,315
+Benin,BEN,Sub-Saharan Africa (excluding high income),protection,3,77.68,57
+Benin,BEN,Sub-Saharan Africa (excluding high income),protection,0,44.58,822
+Bolivia,BOL,Latin America & Caribbean (excluding high income),protection,1,37.57,152
+Bolivia,BOL,Latin America & Caribbean (excluding high income),protection,2,64.34,601
+Bolivia,BOL,Latin America & Caribbean (excluding high income),protection,3,67.35,134
+Bolivia,BOL,Latin America & Caribbean (excluding high income),protection,0,58.27,887
+Botswana,BWA,Sub-Saharan Africa (excluding high income),protection,1,42.76,161
+Botswana,BWA,Sub-Saharan Africa (excluding high income),protection,2,68.65,642
+Botswana,BWA,Sub-Saharan Africa (excluding high income),protection,3,92.07,114
+Botswana,BWA,Sub-Saharan Africa (excluding high income),protection,0,61.92,917
+Brazil,BRA,Latin America & Caribbean (excluding high income),protection,1,62.39,280
+Brazil,BRA,Latin America & Caribbean (excluding high income),protection,2,85.46,459
+Brazil,BRA,Latin America & Caribbean (excluding high income),protection,3,88.75,106
+Brazil,BRA,Latin America & Caribbean (excluding high income),protection,0,79.7,845
+Burkina Faso,BFA,Sub-Saharan Africa (excluding high income),protection,1,38.8,575
+Burkina Faso,BFA,Sub-Saharan Africa (excluding high income),protection,2,74.33,303
+Burkina Faso,BFA,Sub-Saharan Africa (excluding high income),protection,3,66.55,9
+Burkina Faso,BFA,Sub-Saharan Africa (excluding high income),protection,0,46.96,887
+Cambodia,KHM,East Asia & Pacific (excluding high income),protection,1,38.33,683
+Cambodia,KHM,East Asia & Pacific (excluding high income),protection,2,56.8,68
+Cambodia,KHM,East Asia & Pacific (excluding high income),protection,3,86.93,9
+Cambodia,KHM,East Asia & Pacific (excluding high income),protection,0,43.15,760
+Cameroon,CMR,Sub-Saharan Africa (excluding high income),protection,1,43.24,235
+Cameroon,CMR,Sub-Saharan Africa (excluding high income),protection,2,67.28,529
+Cameroon,CMR,Sub-Saharan Africa (excluding high income),protection,3,89.2,38
+Cameroon,CMR,Sub-Saharan Africa (excluding high income),protection,0,57.25,802
+Chad,TCD,Sub-Saharan Africa (excluding high income),protection,1,30.9,322
+Chad,TCD,Sub-Saharan Africa (excluding high income),protection,2,60.41,304
+Chad,TCD,Sub-Saharan Africa (excluding high income),protection,3,60.5,12
+Chad,TCD,Sub-Saharan Africa (excluding high income),protection,0,35.99,638
+Colombia,COL,Latin America & Caribbean (excluding high income),protection,1,38.23,207
+Colombia,COL,Latin America & Caribbean (excluding high income),protection,2,72.7,590
+Colombia,COL,Latin America & Caribbean (excluding high income),protection,3,80.44,67
+Colombia,COL,Latin America & Caribbean (excluding high income),protection,0,65.87,864
+Comoros,COM,Sub-Saharan Africa (excluding high income),protection,1,37.73,282
+Comoros,COM,Sub-Saharan Africa (excluding high income),protection,2,64.77,310
+Comoros,COM,Sub-Saharan Africa (excluding high income),protection,3,65.84,124
+Comoros,COM,Sub-Saharan Africa (excluding high income),protection,0,48.64,716
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa (excluding high income),protection,1,41.68,29
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa (excluding high income),protection,2,50.73,447
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa (excluding high income),protection,3,74.63,199
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa (excluding high income),protection,0,53.34,675
+"Congo, Rep.",COG,Sub-Saharan Africa (excluding high income),protection,1,35.41,180
+"Congo, Rep.",COG,Sub-Saharan Africa (excluding high income),protection,2,51.06,592
+"Congo, Rep.",COG,Sub-Saharan Africa (excluding high income),protection,3,73.48,11
+"Congo, Rep.",COG,Sub-Saharan Africa (excluding high income),protection,0,45.21,783
+Costa Rica,CRI,Latin America & Caribbean (excluding high income),protection,1,51.26,259
+Costa Rica,CRI,Latin America & Caribbean (excluding high income),protection,2,80.49,448
+Costa Rica,CRI,Latin America & Caribbean (excluding high income),protection,3,88.0,187
+Costa Rica,CRI,Latin America & Caribbean (excluding high income),protection,0,72.67,894
+Cote d'Ivoire,CIV,Sub-Saharan Africa (excluding high income),protection,1,35.82,501
+Cote d'Ivoire,CIV,Sub-Saharan Africa (excluding high income),protection,2,64.88,385
+Cote d'Ivoire,CIV,Sub-Saharan Africa (excluding high income),protection,3,77.56,24
+Cote d'Ivoire,CIV,Sub-Saharan Africa (excluding high income),protection,0,45.7,910
+Dominican Republic,DOM,Latin America & Caribbean (excluding high income),protection,1,52.47,232
+Dominican Republic,DOM,Latin America & Caribbean (excluding high income),protection,2,80.9,494
+Dominican Republic,DOM,Latin America & Caribbean (excluding high income),protection,3,86.82,98
+Dominican Republic,DOM,Latin America & Caribbean (excluding high income),protection,0,73.41,824
+Ecuador,ECU,Latin America & Caribbean (excluding high income),protection,1,31.41,147
+Ecuador,ECU,Latin America & Caribbean (excluding high income),protection,2,70.78,607
+Ecuador,ECU,Latin America & Caribbean (excluding high income),protection,3,76.26,125
+Ecuador,ECU,Latin America & Caribbean (excluding high income),protection,0,60.67,879
+"Egypt, Arab Rep.",EGY,Middle East & North Africa (excluding high income),protection,1,32.61,285
+"Egypt, Arab Rep.",EGY,Middle East & North Africa (excluding high income),protection,2,73.38,466
+"Egypt, Arab Rep.",EGY,Middle East & North Africa (excluding high income),protection,3,87.47,111
+"Egypt, Arab Rep.",EGY,Middle East & North Africa (excluding high income),protection,0,55.61,862
+El Salvador,SLV,Latin America & Caribbean (excluding high income),protection,1,43.54,448
+El Salvador,SLV,Latin America & Caribbean (excluding high income),protection,2,68.99,311
+El Salvador,SLV,Latin America & Caribbean (excluding high income),protection,3,86.28,75
+El Salvador,SLV,Latin America & Caribbean (excluding high income),protection,0,54.94,834
+Eswatini,SWZ,Sub-Saharan Africa (excluding high income),protection,1,34.63,240
+Eswatini,SWZ,Sub-Saharan Africa (excluding high income),protection,2,63.33,591
+Eswatini,SWZ,Sub-Saharan Africa (excluding high income),protection,3,75.62,79
+Eswatini,SWZ,Sub-Saharan Africa (excluding high income),protection,0,51.02,910
+Ethiopia,ETH,Sub-Saharan Africa (excluding high income),protection,1,32.81,352
+Ethiopia,ETH,Sub-Saharan Africa (excluding high income),protection,2,62.7,294
+Ethiopia,ETH,Sub-Saharan Africa (excluding high income),protection,3,80.17,49
+Ethiopia,ETH,Sub-Saharan Africa (excluding high income),protection,0,42.25,695
+Gabon,GAB,Sub-Saharan Africa (excluding high income),protection,1,46.59,278
+Gabon,GAB,Sub-Saharan Africa (excluding high income),protection,2,66.42,560
+Gabon,GAB,Sub-Saharan Africa (excluding high income),protection,3,61.51,61
+Gabon,GAB,Sub-Saharan Africa (excluding high income),protection,0,56.99,899
+"Gambia, The",GMB,Sub-Saharan Africa (excluding high income),protection,1,44.98,310
+"Gambia, The",GMB,Sub-Saharan Africa (excluding high income),protection,2,86.47,482
+"Gambia, The",GMB,Sub-Saharan Africa (excluding high income),protection,3,79.24,48
+"Gambia, The",GMB,Sub-Saharan Africa (excluding high income),protection,0,63.41,840
+Ghana,GHA,Sub-Saharan Africa (excluding high income),protection,1,25.07,209
+Ghana,GHA,Sub-Saharan Africa (excluding high income),protection,2,61.78,572
+Ghana,GHA,Sub-Saharan Africa (excluding high income),protection,3,86.44,114
+Ghana,GHA,Sub-Saharan Africa (excluding high income),protection,0,51.1,895
+Guatemala,GTM,Latin America & Caribbean (excluding high income),protection,1,39.56,373
+Guatemala,GTM,Latin America & Caribbean (excluding high income),protection,2,66.62,368
+Guatemala,GTM,Latin America & Caribbean (excluding high income),protection,3,80.49,53
+Guatemala,GTM,Latin America & Caribbean (excluding high income),protection,0,53.75,794
+Guinea,GIN,Sub-Saharan Africa (excluding high income),protection,1,29.17,478
+Guinea,GIN,Sub-Saharan Africa (excluding high income),protection,2,65.99,283
+Guinea,GIN,Sub-Saharan Africa (excluding high income),protection,3,74.84,97
+Guinea,GIN,Sub-Saharan Africa (excluding high income),protection,0,38.04,858
+Honduras,HND,Latin America & Caribbean (excluding high income),protection,1,43.46,434
+Honduras,HND,Latin America & Caribbean (excluding high income),protection,2,68.48,323
+Honduras,HND,Latin America & Caribbean (excluding high income),protection,3,61.19,47
+Honduras,HND,Latin America & Caribbean (excluding high income),protection,0,52.75,804
+India,IND,South Asia,protection,1,41.25,1006
+India,IND,South Asia,protection,2,79.87,853
+India,IND,South Asia,protection,3,89.14,281
+India,IND,South Asia,protection,0,57.68,2140
+Indonesia,IDN,East Asia & Pacific (excluding high income),protection,1,46.9,221
+Indonesia,IDN,East Asia & Pacific (excluding high income),protection,2,77.69,585
+Indonesia,IDN,East Asia & Pacific (excluding high income),protection,3,86.49,41
+Indonesia,IDN,East Asia & Pacific (excluding high income),protection,0,69.4,847
+Iraq,IRQ,Middle East & North Africa (excluding high income),protection,1,54.35,310
+Iraq,IRQ,Middle East & North Africa (excluding high income),protection,2,82.36,398
+Iraq,IRQ,Middle East & North Africa (excluding high income),protection,3,93.59,219
+Iraq,IRQ,Middle East & North Africa (excluding high income),protection,0,69.56,927
+Jordan,JOR,Middle East & North Africa (excluding high income),protection,1,61.93,189
+Jordan,JOR,Middle East & North Africa (excluding high income),protection,2,82.24,584
+Jordan,JOR,Middle East & North Africa (excluding high income),protection,3,82.38,124
+Jordan,JOR,Middle East & North Africa (excluding high income),protection,0,78.15,897
+Kenya,KEN,Sub-Saharan Africa (excluding high income),protection,1,47.21,229
+Kenya,KEN,Sub-Saharan Africa (excluding high income),protection,2,78.6,636
+Kenya,KEN,Sub-Saharan Africa (excluding high income),protection,3,84.17,66
+Kenya,KEN,Sub-Saharan Africa (excluding high income),protection,0,69.15,931
+Kyrgyz Republic,KGZ,Europe & Central Asia (excluding high income),protection,1,65.98,107
+Kyrgyz Republic,KGZ,Europe & Central Asia (excluding high income),protection,2,63.56,638
+Kyrgyz Republic,KGZ,Europe & Central Asia (excluding high income),protection,3,80.09,184
+Kyrgyz Republic,KGZ,Europe & Central Asia (excluding high income),protection,0,67.62,929
+Lao PDR,LAO,East Asia & Pacific (excluding high income),protection,1,51.38,420
+Lao PDR,LAO,East Asia & Pacific (excluding high income),protection,2,70.27,272
+Lao PDR,LAO,East Asia & Pacific (excluding high income),protection,3,84.96,150
+Lao PDR,LAO,East Asia & Pacific (excluding high income),protection,0,59.17,842
+Lebanon,LBN,Middle East & North Africa (excluding high income),protection,1,51.16,217
+Lebanon,LBN,Middle East & North Africa (excluding high income),protection,2,76.96,562
+Lebanon,LBN,Middle East & North Africa (excluding high income),protection,3,91.23,176
+Lebanon,LBN,Middle East & North Africa (excluding high income),protection,0,71.58,955
+Liberia,LBR,Sub-Saharan Africa (excluding high income),protection,1,41.5,363
+Liberia,LBR,Sub-Saharan Africa (excluding high income),protection,2,71.32,356
+Liberia,LBR,Sub-Saharan Africa (excluding high income),protection,3,87.98,20
+Liberia,LBR,Sub-Saharan Africa (excluding high income),protection,0,54.15,739
+Madagascar,MDG,Sub-Saharan Africa (excluding high income),protection,1,39.32,291
+Madagascar,MDG,Sub-Saharan Africa (excluding high income),protection,2,55.9,204
+Madagascar,MDG,Sub-Saharan Africa (excluding high income),protection,3,58.67,6
+Madagascar,MDG,Sub-Saharan Africa (excluding high income),protection,0,45.53,501
+Malawi,MWI,Sub-Saharan Africa (excluding high income),protection,1,41.98,330
+Malawi,MWI,Sub-Saharan Africa (excluding high income),protection,2,45.18,303
+Malawi,MWI,Sub-Saharan Africa (excluding high income),protection,3,77.42,8
+Malawi,MWI,Sub-Saharan Africa (excluding high income),protection,0,43.29,641
+Malaysia,MYS,East Asia & Pacific (excluding high income),protection,1,50.03,134
+Malaysia,MYS,East Asia & Pacific (excluding high income),protection,2,83.59,609
+Malaysia,MYS,East Asia & Pacific (excluding high income),protection,3,93.53,179
+Malaysia,MYS,East Asia & Pacific (excluding high income),protection,0,79.52,922
+Mali,MLI,Sub-Saharan Africa (excluding high income),protection,1,38.71,542
+Mali,MLI,Sub-Saharan Africa (excluding high income),protection,2,68.6,308
+Mali,MLI,Sub-Saharan Africa (excluding high income),protection,3,67.19,40
+Mali,MLI,Sub-Saharan Africa (excluding high income),protection,0,45.49,890
+Mauritania,MRT,Sub-Saharan Africa (excluding high income),protection,1,51.55,376
+Mauritania,MRT,Sub-Saharan Africa (excluding high income),protection,2,80.28,485
+Mauritania,MRT,Sub-Saharan Africa (excluding high income),protection,3,90.67,20
+Mauritania,MRT,Sub-Saharan Africa (excluding high income),protection,0,59.71,881
+Mexico,MEX,Latin America & Caribbean (excluding high income),protection,1,38.14,173
+Mexico,MEX,Latin America & Caribbean (excluding high income),protection,2,75.18,535
+Mexico,MEX,Latin America & Caribbean (excluding high income),protection,3,91.76,117
+Mexico,MEX,Latin America & Caribbean (excluding high income),protection,0,71.11,825
+Mongolia,MNG,East Asia & Pacific (excluding high income),protection,1,63.63,251
+Mongolia,MNG,East Asia & Pacific (excluding high income),protection,2,79.02,488
+Mongolia,MNG,East Asia & Pacific (excluding high income),protection,3,87.23,240
+Mongolia,MNG,East Asia & Pacific (excluding high income),protection,0,76.48,979
+Morocco,MAR,Middle East & North Africa (excluding high income),protection,1,50.24,551
+Morocco,MAR,Middle East & North Africa (excluding high income),protection,2,87.88,272
+Morocco,MAR,Middle East & North Africa (excluding high income),protection,3,86.55,77
+Morocco,MAR,Middle East & North Africa (excluding high income),protection,0,64.3,900
+Mozambique,MOZ,Sub-Saharan Africa (excluding high income),protection,1,30.26,267
+Mozambique,MOZ,Sub-Saharan Africa (excluding high income),protection,2,57.58,493
+Mozambique,MOZ,Sub-Saharan Africa (excluding high income),protection,3,,0
+Mozambique,MOZ,Sub-Saharan Africa (excluding high income),protection,0,39.58,760
+Namibia,NAM,Sub-Saharan Africa (excluding high income),protection,1,51.48,144
+Namibia,NAM,Sub-Saharan Africa (excluding high income),protection,2,72.61,551
+Namibia,NAM,Sub-Saharan Africa (excluding high income),protection,3,87.7,157
+Namibia,NAM,Sub-Saharan Africa (excluding high income),protection,0,67.68,852
+Nepal,NPL,South Asia,protection,1,41.3,483
+Nepal,NPL,South Asia,protection,2,85.36,296
+Nepal,NPL,South Asia,protection,3,87.74,39
+Nepal,NPL,South Asia,protection,0,54.12,818
+Nicaragua,NIC,Latin America & Caribbean (excluding high income),protection,1,37.56,211
+Nicaragua,NIC,Latin America & Caribbean (excluding high income),protection,2,66.29,538
+Nicaragua,NIC,Latin America & Caribbean (excluding high income),protection,3,70.7,227
+Nicaragua,NIC,Latin America & Caribbean (excluding high income),protection,0,54.16,976
+Niger,NER,Sub-Saharan Africa (excluding high income),protection,1,42.74,422
+Niger,NER,Sub-Saharan Africa (excluding high income),protection,2,71.81,177
+Niger,NER,Sub-Saharan Africa (excluding high income),protection,3,0.0,1
+Niger,NER,Sub-Saharan Africa (excluding high income),protection,0,45.32,600
+Nigeria,NGA,Sub-Saharan Africa (excluding high income),protection,1,18.29,120
+Nigeria,NGA,Sub-Saharan Africa (excluding high income),protection,2,52.38,765
+Nigeria,NGA,Sub-Saharan Africa (excluding high income),protection,3,50.77,29
+Nigeria,NGA,Sub-Saharan Africa (excluding high income),protection,0,39.64,914
+Pakistan,PAK,South Asia,protection,1,28.29,310
+Pakistan,PAK,South Asia,protection,2,71.54,317
+Pakistan,PAK,South Asia,protection,3,86.53,50
+Pakistan,PAK,South Asia,protection,0,46.63,677
+Panama,PAN,High income,protection,1,31.16,116
+Panama,PAN,High income,protection,2,70.35,572
+Panama,PAN,High income,protection,3,82.33,147
+Panama,PAN,High income,protection,0,66.61,835
+Paraguay,PRY,Latin America & Caribbean (excluding high income),protection,1,36.97,328
+Paraguay,PRY,Latin America & Caribbean (excluding high income),protection,2,73.71,435
+Paraguay,PRY,Latin America & Caribbean (excluding high income),protection,3,85.44,156
+Paraguay,PRY,Latin America & Caribbean (excluding high income),protection,0,63.09,919
+Peru,PER,Latin America & Caribbean (excluding high income),protection,1,28.89,117
+Peru,PER,Latin America & Caribbean (excluding high income),protection,2,67.21,637
+Peru,PER,Latin America & Caribbean (excluding high income),protection,3,72.86,99
+Peru,PER,Latin America & Caribbean (excluding high income),protection,0,61.92,853
+Philippines,PHL,East Asia & Pacific (excluding high income),protection,1,59.77,244
+Philippines,PHL,East Asia & Pacific (excluding high income),protection,2,83.37,477
+Philippines,PHL,East Asia & Pacific (excluding high income),protection,3,94.48,73
+Philippines,PHL,East Asia & Pacific (excluding high income),protection,0,79.62,794
+Senegal,SEN,Sub-Saharan Africa (excluding high income),protection,1,61.65,394
+Senegal,SEN,Sub-Saharan Africa (excluding high income),protection,2,86.23,457
+Senegal,SEN,Sub-Saharan Africa (excluding high income),protection,3,95.49,51
+Senegal,SEN,Sub-Saharan Africa (excluding high income),protection,0,69.06,902
+Sierra Leone,SLE,Sub-Saharan Africa (excluding high income),protection,1,36.19,255
+Sierra Leone,SLE,Sub-Saharan Africa (excluding high income),protection,2,70.82,333
+Sierra Leone,SLE,Sub-Saharan Africa (excluding high income),protection,3,76.48,51
+Sierra Leone,SLE,Sub-Saharan Africa (excluding high income),protection,0,52.34,639
+South Africa,ZAF,Sub-Saharan Africa (excluding high income),protection,1,34.48,106
+South Africa,ZAF,Sub-Saharan Africa (excluding high income),protection,2,76.43,594
+South Africa,ZAF,Sub-Saharan Africa (excluding high income),protection,3,77.44,92
+South Africa,ZAF,Sub-Saharan Africa (excluding high income),protection,0,68.23,792
+Sri Lanka,LKA,South Asia,protection,1,32.65,195
+Sri Lanka,LKA,South Asia,protection,2,64.19,544
+Sri Lanka,LKA,South Asia,protection,3,97.05,6
+Sri Lanka,LKA,South Asia,protection,0,56.54,745
+Tajikistan,TJK,Europe & Central Asia (excluding high income),protection,1,62.99,147
+Tajikistan,TJK,Europe & Central Asia (excluding high income),protection,2,73.19,423
+Tajikistan,TJK,Europe & Central Asia (excluding high income),protection,3,76.55,240
+Tajikistan,TJK,Europe & Central Asia (excluding high income),protection,0,71.47,810
+Tanzania,TZA,Sub-Saharan Africa (excluding high income),protection,1,24.07,504
+Tanzania,TZA,Sub-Saharan Africa (excluding high income),protection,2,54.13,286
+Tanzania,TZA,Sub-Saharan Africa (excluding high income),protection,3,100.0,17
+Tanzania,TZA,Sub-Saharan Africa (excluding high income),protection,0,32.14,807
+Thailand,THA,East Asia & Pacific (excluding high income),protection,1,60.73,489
+Thailand,THA,East Asia & Pacific (excluding high income),protection,2,83.95,243
+Thailand,THA,East Asia & Pacific (excluding high income),protection,3,92.84,81
+Thailand,THA,East Asia & Pacific (excluding high income),protection,0,69.88,813
+Togo,TGO,Sub-Saharan Africa (excluding high income),protection,1,31.52,265
+Togo,TGO,Sub-Saharan Africa (excluding high income),protection,2,60.1,534
+Togo,TGO,Sub-Saharan Africa (excluding high income),protection,3,82.25,67
+Togo,TGO,Sub-Saharan Africa (excluding high income),protection,0,44.58,866
+Tunisia,TUN,Middle East & North Africa (excluding high income),protection,1,25.36,305
+Tunisia,TUN,Middle East & North Africa (excluding high income),protection,2,81.43,516
+Tunisia,TUN,Middle East & North Africa (excluding high income),protection,3,92.64,141
+Tunisia,TUN,Middle East & North Africa (excluding high income),protection,0,57.83,962
+Turkiye,TUR,Europe & Central Asia (excluding high income),protection,1,34.13,161
+Turkiye,TUR,Europe & Central Asia (excluding high income),protection,2,81.7,603
+Turkiye,TUR,Europe & Central Asia (excluding high income),protection,3,82.05,212
+Turkiye,TUR,Europe & Central Asia (excluding high income),protection,0,71.76,976
+Uganda,UGA,Sub-Saharan Africa (excluding high income),protection,1,33.93,268
+Uganda,UGA,Sub-Saharan Africa (excluding high income),protection,2,60.37,565
+Uganda,UGA,Sub-Saharan Africa (excluding high income),protection,3,100.0,7
+Uganda,UGA,Sub-Saharan Africa (excluding high income),protection,0,48.65,840
+Uzbekistan,UZB,Europe & Central Asia (excluding high income),protection,1,50.61,81
+Uzbekistan,UZB,Europe & Central Asia (excluding high income),protection,2,57.25,612
+Uzbekistan,UZB,Europe & Central Asia (excluding high income),protection,3,62.73,134
+Uzbekistan,UZB,Europe & Central Asia (excluding high income),protection,0,57.2,827
+"Venezuela, RB",VEN,Latin America & Caribbean (excluding high income),protection,1,63.03,133
+"Venezuela, RB",VEN,Latin America & Caribbean (excluding high income),protection,2,79.97,428
+"Venezuela, RB",VEN,Latin America & Caribbean (excluding high income),protection,3,76.37,221
+"Venezuela, RB",VEN,Latin America & Caribbean (excluding high income),protection,0,74.79,782
+Viet Nam,VNM,East Asia & Pacific (excluding high income),protection,1,36.87,197
+Viet Nam,VNM,East Asia & Pacific (excluding high income),protection,2,67.86,661
+Viet Nam,VNM,East Asia & Pacific (excluding high income),protection,3,88.57,108
+Viet Nam,VNM,East Asia & Pacific (excluding high income),protection,0,68.06,966
+West Bank and Gaza,PSE,Middle East & North Africa (excluding high income),protection,1,64.35,166
+West Bank and Gaza,PSE,Middle East & North Africa (excluding high income),protection,2,85.74,584
+West Bank and Gaza,PSE,Middle East & North Africa (excluding high income),protection,3,84.18,206
+West Bank and Gaza,PSE,Middle East & North Africa (excluding high income),protection,0,81.64,956
+Zambia,ZMB,Sub-Saharan Africa (excluding high income),protection,1,44.77,194
+Zambia,ZMB,Sub-Saharan Africa (excluding high income),protection,2,63.65,534
+Zambia,ZMB,Sub-Saharan Africa (excluding high income),protection,3,91.98,138
+Zambia,ZMB,Sub-Saharan Africa (excluding high income),protection,0,56.41,866
+Zimbabwe,ZWE,Sub-Saharan Africa (excluding high income),protection,1,41.13,183
+Zimbabwe,ZWE,Sub-Saharan Africa (excluding high income),protection,2,60.6,605
+Zimbabwe,ZWE,Sub-Saharan Africa (excluding high income),protection,3,73.37,57
+Zimbabwe,ZWE,Sub-Saharan Africa (excluding high income),protection,0,54.71,845
+Argentina,ARG,Latin America & Caribbean (excluding high income),pin_change,1,58.66,89
+Argentina,ARG,Latin America & Caribbean (excluding high income),pin_change,2,91.89,527
+Argentina,ARG,Latin America & Caribbean (excluding high income),pin_change,3,95.46,83
+Argentina,ARG,Latin America & Caribbean (excluding high income),pin_change,0,87.24,699
+Bangladesh,BGD,South Asia,pin_change,1,46.76,64
+Bangladesh,BGD,South Asia,pin_change,2,80.65,218
+Bangladesh,BGD,South Asia,pin_change,3,89.3,19
+Bangladesh,BGD,South Asia,pin_change,0,76.46,301
+Belize,BLZ,Latin America & Caribbean (excluding high income),pin_change,1,75.13,86
+Belize,BLZ,Latin America & Caribbean (excluding high income),pin_change,2,87.41,125
+Belize,BLZ,Latin America & Caribbean (excluding high income),pin_change,3,97.55,48
+Belize,BLZ,Latin America & Caribbean (excluding high income),pin_change,0,84.75,259
+Benin,BEN,Sub-Saharan Africa (excluding high income),pin_change,1,64.91,181
+Benin,BEN,Sub-Saharan Africa (excluding high income),pin_change,2,88.9,223
+Benin,BEN,Sub-Saharan Africa (excluding high income),pin_change,3,89.91,44
+Benin,BEN,Sub-Saharan Africa (excluding high income),pin_change,0,74.64,448
+Bolivia,BOL,Latin America & Caribbean (excluding high income),pin_change,1,48.93,54
+Bolivia,BOL,Latin America & Caribbean (excluding high income),pin_change,2,91.02,348
+Bolivia,BOL,Latin America & Caribbean (excluding high income),pin_change,3,89.99,84
+Bolivia,BOL,Latin America & Caribbean (excluding high income),pin_change,0,84.14,486
+Botswana,BWA,Sub-Saharan Africa (excluding high income),pin_change,1,62.43,64
+Botswana,BWA,Sub-Saharan Africa (excluding high income),pin_change,2,89.46,471
+Botswana,BWA,Sub-Saharan Africa (excluding high income),pin_change,3,95.97,101
+Botswana,BWA,Sub-Saharan Africa (excluding high income),pin_change,0,84.38,636
+Brazil,BRA,Latin America & Caribbean (excluding high income),pin_change,1,51.96,163
+Brazil,BRA,Latin America & Caribbean (excluding high income),pin_change,2,84.88,379
+Brazil,BRA,Latin America & Caribbean (excluding high income),pin_change,3,88.83,91
+Brazil,BRA,Latin America & Caribbean (excluding high income),pin_change,0,78.57,633
+Burkina Faso,BFA,Sub-Saharan Africa (excluding high income),pin_change,1,58.87,229
+Burkina Faso,BFA,Sub-Saharan Africa (excluding high income),pin_change,2,91.61,230
+Burkina Faso,BFA,Sub-Saharan Africa (excluding high income),pin_change,3,100.0,6
+Burkina Faso,BFA,Sub-Saharan Africa (excluding high income),pin_change,0,70.83,465
+Cambodia,KHM,East Asia & Pacific (excluding high income),pin_change,1,73.78,223
+Cambodia,KHM,East Asia & Pacific (excluding high income),pin_change,2,75.6,37
+Cambodia,KHM,East Asia & Pacific (excluding high income),pin_change,3,100.0,8
+Cambodia,KHM,East Asia & Pacific (excluding high income),pin_change,0,75.67,268
+Cameroon,CMR,Sub-Saharan Africa (excluding high income),pin_change,1,65.15,100
+Cameroon,CMR,Sub-Saharan Africa (excluding high income),pin_change,2,89.81,360
+Cameroon,CMR,Sub-Saharan Africa (excluding high income),pin_change,3,96.06,32
+Cameroon,CMR,Sub-Saharan Africa (excluding high income),pin_change,0,81.86,492
+Chad,TCD,Sub-Saharan Africa (excluding high income),pin_change,1,76.22,118
+Chad,TCD,Sub-Saharan Africa (excluding high income),pin_change,2,93.58,175
+Chad,TCD,Sub-Saharan Africa (excluding high income),pin_change,3,100.0,8
+Chad,TCD,Sub-Saharan Africa (excluding high income),pin_change,0,81.33,301
+Colombia,COL,Latin America & Caribbean (excluding high income),pin_change,1,64.85,80
+Colombia,COL,Latin America & Caribbean (excluding high income),pin_change,2,92.66,432
+Colombia,COL,Latin America & Caribbean (excluding high income),pin_change,3,98.82,55
+Colombia,COL,Latin America & Caribbean (excluding high income),pin_change,0,89.77,567
+Comoros,COM,Sub-Saharan Africa (excluding high income),pin_change,1,64.4,99
+Comoros,COM,Sub-Saharan Africa (excluding high income),pin_change,2,86.28,194
+Comoros,COM,Sub-Saharan Africa (excluding high income),pin_change,3,88.18,80
+Comoros,COM,Sub-Saharan Africa (excluding high income),pin_change,0,76.32,373
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa (excluding high income),pin_change,1,41.98,13
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa (excluding high income),pin_change,2,79.58,251
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa (excluding high income),pin_change,3,92.93,143
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa (excluding high income),pin_change,0,78.6,407
+"Congo, Rep.",COG,Sub-Saharan Africa (excluding high income),pin_change,1,74.82,63
+"Congo, Rep.",COG,Sub-Saharan Africa (excluding high income),pin_change,2,84.79,310
+"Congo, Rep.",COG,Sub-Saharan Africa (excluding high income),pin_change,3,100.0,8
+"Congo, Rep.",COG,Sub-Saharan Africa (excluding high income),pin_change,0,81.97,381
+Costa Rica,CRI,Latin America & Caribbean (excluding high income),pin_change,1,65.06,118
+Costa Rica,CRI,Latin America & Caribbean (excluding high income),pin_change,2,92.0,345
+Costa Rica,CRI,Latin America & Caribbean (excluding high income),pin_change,3,94.49,156
+Costa Rica,CRI,Latin America & Caribbean (excluding high income),pin_change,0,86.5,619
+Cote d'Ivoire,CIV,Sub-Saharan Africa (excluding high income),pin_change,1,73.6,190
+Cote d'Ivoire,CIV,Sub-Saharan Africa (excluding high income),pin_change,2,91.79,260
+Cote d'Ivoire,CIV,Sub-Saharan Africa (excluding high income),pin_change,3,94.71,17
+Cote d'Ivoire,CIV,Sub-Saharan Africa (excluding high income),pin_change,0,82.35,467
+Dominican Republic,DOM,Latin America & Caribbean (excluding high income),pin_change,1,66.71,107
+Dominican Republic,DOM,Latin America & Caribbean (excluding high income),pin_change,2,92.9,374
+Dominican Republic,DOM,Latin America & Caribbean (excluding high income),pin_change,3,89.13,82
+Dominican Republic,DOM,Latin America & Caribbean (excluding high income),pin_change,0,86.8,563
+Ecuador,ECU,Latin America & Caribbean (excluding high income),pin_change,1,61.99,48
+Ecuador,ECU,Latin America & Caribbean (excluding high income),pin_change,2,92.06,399
+Ecuador,ECU,Latin America & Caribbean (excluding high income),pin_change,3,93.92,100
+Ecuador,ECU,Latin America & Caribbean (excluding high income),pin_change,0,88.09,547
+"Egypt, Arab Rep.",EGY,Middle East & North Africa (excluding high income),pin_change,1,69.41,75
+"Egypt, Arab Rep.",EGY,Middle East & North Africa (excluding high income),pin_change,2,95.37,320
+"Egypt, Arab Rep.",EGY,Middle East & North Africa (excluding high income),pin_change,3,97.9,96
+"Egypt, Arab Rep.",EGY,Middle East & North Africa (excluding high income),pin_change,0,88.52,491
+El Salvador,SLV,Latin America & Caribbean (excluding high income),pin_change,1,71.54,167
+El Salvador,SLV,Latin America & Caribbean (excluding high income),pin_change,2,88.74,201
+El Salvador,SLV,Latin America & Caribbean (excluding high income),pin_change,3,96.64,60
+El Salvador,SLV,Latin America & Caribbean (excluding high income),pin_change,0,81.48,428
+Eswatini,SWZ,Sub-Saharan Africa (excluding high income),pin_change,1,79.68,85
+Eswatini,SWZ,Sub-Saharan Africa (excluding high income),pin_change,2,94.06,369
+Eswatini,SWZ,Sub-Saharan Africa (excluding high income),pin_change,3,99.11,60
+Eswatini,SWZ,Sub-Saharan Africa (excluding high income),pin_change,0,90.01,514
+Ethiopia,ETH,Sub-Saharan Africa (excluding high income),pin_change,1,81.66,122
+Ethiopia,ETH,Sub-Saharan Africa (excluding high income),pin_change,2,93.81,172
+Ethiopia,ETH,Sub-Saharan Africa (excluding high income),pin_change,3,100.0,37
+Ethiopia,ETH,Sub-Saharan Africa (excluding high income),pin_change,0,87.55,331
+Gabon,GAB,Sub-Saharan Africa (excluding high income),pin_change,1,71.89,132
+Gabon,GAB,Sub-Saharan Africa (excluding high income),pin_change,2,93.43,379
+Gabon,GAB,Sub-Saharan Africa (excluding high income),pin_change,3,98.54,39
+Gabon,GAB,Sub-Saharan Africa (excluding high income),pin_change,0,85.37,550
+"Gambia, The",GMB,Sub-Saharan Africa (excluding high income),pin_change,1,71.49,145
+"Gambia, The",GMB,Sub-Saharan Africa (excluding high income),pin_change,2,94.89,416
+"Gambia, The",GMB,Sub-Saharan Africa (excluding high income),pin_change,3,100.0,40
+"Gambia, The",GMB,Sub-Saharan Africa (excluding high income),pin_change,0,85.96,601
+Ghana,GHA,Sub-Saharan Africa (excluding high income),pin_change,1,77.83,60
+Ghana,GHA,Sub-Saharan Africa (excluding high income),pin_change,2,89.85,359
+Ghana,GHA,Sub-Saharan Africa (excluding high income),pin_change,3,99.33,97
+Ghana,GHA,Sub-Saharan Africa (excluding high income),pin_change,0,89.05,516
+Guatemala,GTM,Latin America & Caribbean (excluding high income),pin_change,1,69.97,137
+Guatemala,GTM,Latin America & Caribbean (excluding high income),pin_change,2,91.02,236
+Guatemala,GTM,Latin America & Caribbean (excluding high income),pin_change,3,95.14,43
+Guatemala,GTM,Latin America & Caribbean (excluding high income),pin_change,0,83.62,416
+Guinea,GIN,Sub-Saharan Africa (excluding high income),pin_change,1,61.0,169
+Guinea,GIN,Sub-Saharan Africa (excluding high income),pin_change,2,90.36,184
+Guinea,GIN,Sub-Saharan Africa (excluding high income),pin_change,3,93.83,71
+Guinea,GIN,Sub-Saharan Africa (excluding high income),pin_change,0,73.37,424
+Honduras,HND,Latin America & Caribbean (excluding high income),pin_change,1,85.4,147
+Honduras,HND,Latin America & Caribbean (excluding high income),pin_change,2,92.95,203
+Honduras,HND,Latin America & Caribbean (excluding high income),pin_change,3,97.46,25
+Honduras,HND,Latin America & Caribbean (excluding high income),pin_change,0,89.41,375
+India,IND,South Asia,pin_change,1,53.79,424
+India,IND,South Asia,pin_change,2,81.71,650
+India,IND,South Asia,pin_change,3,85.48,247
+India,IND,South Asia,pin_change,0,70.32,1321
+Indonesia,IDN,East Asia & Pacific (excluding high income),pin_change,1,62.51,94
+Indonesia,IDN,East Asia & Pacific (excluding high income),pin_change,2,83.07,434
+Indonesia,IDN,East Asia & Pacific (excluding high income),pin_change,3,93.67,33
+Indonesia,IDN,East Asia & Pacific (excluding high income),pin_change,0,80.08,561
+Iraq,IRQ,Middle East & North Africa (excluding high income),pin_change,1,76.23,169
+Iraq,IRQ,Middle East & North Africa (excluding high income),pin_change,2,96.43,319
+Iraq,IRQ,Middle East & North Africa (excluding high income),pin_change,3,96.12,198
+Iraq,IRQ,Middle East & North Africa (excluding high income),pin_change,0,88.34,686
+Jordan,JOR,Middle East & North Africa (excluding high income),pin_change,1,71.3,108
+Jordan,JOR,Middle East & North Africa (excluding high income),pin_change,2,89.69,466
+Jordan,JOR,Middle East & North Africa (excluding high income),pin_change,3,94.78,100
+Jordan,JOR,Middle East & North Africa (excluding high income),pin_change,0,87.46,674
+Kenya,KEN,Sub-Saharan Africa (excluding high income),pin_change,1,75.99,112
+Kenya,KEN,Sub-Saharan Africa (excluding high income),pin_change,2,92.8,516
+Kenya,KEN,Sub-Saharan Africa (excluding high income),pin_change,3,96.91,57
+Kenya,KEN,Sub-Saharan Africa (excluding high income),pin_change,0,89.51,685
+Kyrgyz Republic,KGZ,Europe & Central Asia (excluding high income),pin_change,1,88.6,59
+Kyrgyz Republic,KGZ,Europe & Central Asia (excluding high income),pin_change,2,82.05,377
+Kyrgyz Republic,KGZ,Europe & Central Asia (excluding high income),pin_change,3,88.13,143
+Kyrgyz Republic,KGZ,Europe & Central Asia (excluding high income),pin_change,0,84.53,579
+Lao PDR,LAO,East Asia & Pacific (excluding high income),pin_change,1,59.83,184
+Lao PDR,LAO,East Asia & Pacific (excluding high income),pin_change,2,86.83,163
+Lao PDR,LAO,East Asia & Pacific (excluding high income),pin_change,3,83.66,118
+Lao PDR,LAO,East Asia & Pacific (excluding high income),pin_change,0,70.64,465
+Lebanon,LBN,Middle East & North Africa (excluding high income),pin_change,1,70.79,112
+Lebanon,LBN,Middle East & North Africa (excluding high income),pin_change,2,93.2,441
+Lebanon,LBN,Middle East & North Africa (excluding high income),pin_change,3,95.44,157
+Lebanon,LBN,Middle East & North Africa (excluding high income),pin_change,0,89.0,710
+Liberia,LBR,Sub-Saharan Africa (excluding high income),pin_change,1,53.49,145
+Liberia,LBR,Sub-Saharan Africa (excluding high income),pin_change,2,80.06,247
+Liberia,LBR,Sub-Saharan Africa (excluding high income),pin_change,3,87.67,15
+Liberia,LBR,Sub-Saharan Africa (excluding high income),pin_change,0,68.32,407
+Madagascar,MDG,Sub-Saharan Africa (excluding high income),pin_change,1,66.64,114
+Madagascar,MDG,Sub-Saharan Africa (excluding high income),pin_change,2,88.21,104
+Madagascar,MDG,Sub-Saharan Africa (excluding high income),pin_change,3,100.0,4
+Madagascar,MDG,Sub-Saharan Africa (excluding high income),pin_change,0,76.7,222
+Malawi,MWI,Sub-Saharan Africa (excluding high income),pin_change,1,67.15,138
+Malawi,MWI,Sub-Saharan Africa (excluding high income),pin_change,2,85.15,141
+Malawi,MWI,Sub-Saharan Africa (excluding high income),pin_change,3,100.0,6
+Malawi,MWI,Sub-Saharan Africa (excluding high income),pin_change,0,73.8,285
+Malaysia,MYS,East Asia & Pacific (excluding high income),pin_change,1,69.14,62
+Malaysia,MYS,East Asia & Pacific (excluding high income),pin_change,2,87.14,485
+Malaysia,MYS,East Asia & Pacific (excluding high income),pin_change,3,90.12,163
+Malaysia,MYS,East Asia & Pacific (excluding high income),pin_change,0,85.81,710
+Mali,MLI,Sub-Saharan Africa (excluding high income),pin_change,1,66.89,200
+Mali,MLI,Sub-Saharan Africa (excluding high income),pin_change,2,92.68,203
+Mali,MLI,Sub-Saharan Africa (excluding high income),pin_change,3,97.12,29
+Mali,MLI,Sub-Saharan Africa (excluding high income),pin_change,0,75.9,432
+Mauritania,MRT,Sub-Saharan Africa (excluding high income),pin_change,1,76.63,206
+Mauritania,MRT,Sub-Saharan Africa (excluding high income),pin_change,2,93.85,388
+Mauritania,MRT,Sub-Saharan Africa (excluding high income),pin_change,3,100.0,18
+Mauritania,MRT,Sub-Saharan Africa (excluding high income),pin_change,0,83.25,612
+Mexico,MEX,Latin America & Caribbean (excluding high income),pin_change,1,78.99,62
+Mexico,MEX,Latin America & Caribbean (excluding high income),pin_change,2,92.47,389
+Mexico,MEX,Latin America & Caribbean (excluding high income),pin_change,3,95.9,102
+Mexico,MEX,Latin America & Caribbean (excluding high income),pin_change,0,91.96,553
+Mongolia,MNG,East Asia & Pacific (excluding high income),pin_change,1,72.45,156
+Mongolia,MNG,East Asia & Pacific (excluding high income),pin_change,2,81.62,375
+Mongolia,MNG,East Asia & Pacific (excluding high income),pin_change,3,91.78,209
+Mongolia,MNG,East Asia & Pacific (excluding high income),pin_change,0,81.97,740
+Morocco,MAR,Middle East & North Africa (excluding high income),pin_change,1,58.79,256
+Morocco,MAR,Middle East & North Africa (excluding high income),pin_change,2,90.86,224
+Morocco,MAR,Middle East & North Africa (excluding high income),pin_change,3,90.26,64
+Morocco,MAR,Middle East & North Africa (excluding high income),pin_change,0,75.14,544
+Mozambique,MOZ,Sub-Saharan Africa (excluding high income),pin_change,1,66.6,87
+Mozambique,MOZ,Sub-Saharan Africa (excluding high income),pin_change,2,92.6,272
+Mozambique,MOZ,Sub-Saharan Africa (excluding high income),pin_change,3,,0
+Mozambique,MOZ,Sub-Saharan Africa (excluding high income),pin_change,0,79.49,359
+Namibia,NAM,Sub-Saharan Africa (excluding high income),pin_change,1,88.58,79
+Namibia,NAM,Sub-Saharan Africa (excluding high income),pin_change,2,95.98,398
+Namibia,NAM,Sub-Saharan Africa (excluding high income),pin_change,3,96.6,137
+Namibia,NAM,Sub-Saharan Africa (excluding high income),pin_change,0,94.35,614
+Nepal,NPL,South Asia,pin_change,1,58.81,190
+Nepal,NPL,South Asia,pin_change,2,91.73,237
+Nepal,NPL,South Asia,pin_change,3,90.29,35
+Nepal,NPL,South Asia,pin_change,0,73.81,462
+Nicaragua,NIC,Latin America & Caribbean (excluding high income),pin_change,1,60.55,78
+Nicaragua,NIC,Latin America & Caribbean (excluding high income),pin_change,2,92.37,344
+Nicaragua,NIC,Latin America & Caribbean (excluding high income),pin_change,3,89.19,162
+Nicaragua,NIC,Latin America & Caribbean (excluding high income),pin_change,0,81.86,584
+Niger,NER,Sub-Saharan Africa (excluding high income),pin_change,1,66.99,183
+Niger,NER,Sub-Saharan Africa (excluding high income),pin_change,2,86.15,123
+Niger,NER,Sub-Saharan Africa (excluding high income),pin_change,3,,0
+Niger,NER,Sub-Saharan Africa (excluding high income),pin_change,0,69.7,306
+Nigeria,NGA,Sub-Saharan Africa (excluding high income),pin_change,1,82.23,27
+Nigeria,NGA,Sub-Saharan Africa (excluding high income),pin_change,2,93.88,426
+Nigeria,NGA,Sub-Saharan Africa (excluding high income),pin_change,3,93.82,17
+Nigeria,NGA,Sub-Saharan Africa (excluding high income),pin_change,0,91.87,470
+Pakistan,PAK,South Asia,pin_change,1,71.39,97
+Pakistan,PAK,South Asia,pin_change,2,89.17,218
+Pakistan,PAK,South Asia,pin_change,3,76.79,45
+Pakistan,PAK,South Asia,pin_change,0,81.5,360
+Panama,PAN,High income,pin_change,1,81.77,32
+Panama,PAN,High income,pin_change,2,93.98,375
+Panama,PAN,High income,pin_change,3,91.64,115
+Panama,PAN,High income,pin_change,0,92.48,522
+Paraguay,PRY,Latin America & Caribbean (excluding high income),pin_change,1,67.83,110
+Paraguay,PRY,Latin America & Caribbean (excluding high income),pin_change,2,96.09,301
+Paraguay,PRY,Latin America & Caribbean (excluding high income),pin_change,3,95.46,130
+Paraguay,PRY,Latin America & Caribbean (excluding high income),pin_change,0,89.87,541
+Peru,PER,Latin America & Caribbean (excluding high income),pin_change,1,72.15,31
+Peru,PER,Latin America & Caribbean (excluding high income),pin_change,2,86.44,407
+Peru,PER,Latin America & Caribbean (excluding high income),pin_change,3,95.72,69
+Peru,PER,Latin America & Caribbean (excluding high income),pin_change,0,87.0,507
+Philippines,PHL,East Asia & Pacific (excluding high income),pin_change,1,59.13,136
+Philippines,PHL,East Asia & Pacific (excluding high income),pin_change,2,84.24,371
+Philippines,PHL,East Asia & Pacific (excluding high income),pin_change,3,85.31,62
+Philippines,PHL,East Asia & Pacific (excluding high income),pin_change,0,80.22,569
+Senegal,SEN,Sub-Saharan Africa (excluding high income),pin_change,1,81.76,248
+Senegal,SEN,Sub-Saharan Africa (excluding high income),pin_change,2,96.35,391
+Senegal,SEN,Sub-Saharan Africa (excluding high income),pin_change,3,100.0,48
+Senegal,SEN,Sub-Saharan Africa (excluding high income),pin_change,0,87.26,687
+Sierra Leone,SLE,Sub-Saharan Africa (excluding high income),pin_change,1,66.24,86
+Sierra Leone,SLE,Sub-Saharan Africa (excluding high income),pin_change,2,94.76,226
+Sierra Leone,SLE,Sub-Saharan Africa (excluding high income),pin_change,3,90.07,40
+Sierra Leone,SLE,Sub-Saharan Africa (excluding high income),pin_change,0,83.68,352
+South Africa,ZAF,Sub-Saharan Africa (excluding high income),pin_change,1,73.66,33
+South Africa,ZAF,Sub-Saharan Africa (excluding high income),pin_change,2,91.78,418
+South Africa,ZAF,Sub-Saharan Africa (excluding high income),pin_change,3,95.31,71
+South Africa,ZAF,Sub-Saharan Africa (excluding high income),pin_change,0,90.28,522
+Sri Lanka,LKA,South Asia,pin_change,1,41.78,45
+Sri Lanka,LKA,South Asia,pin_change,2,74.92,319
+Sri Lanka,LKA,South Asia,pin_change,3,96.96,5
+Sri Lanka,LKA,South Asia,pin_change,0,70.43,369
+Tajikistan,TJK,Europe & Central Asia (excluding high income),pin_change,1,75.65,90
+Tajikistan,TJK,Europe & Central Asia (excluding high income),pin_change,2,78.63,295
+Tajikistan,TJK,Europe & Central Asia (excluding high income),pin_change,3,88.92,184
+Tajikistan,TJK,Europe & Central Asia (excluding high income),pin_change,0,79.51,569
+Tanzania,TZA,Sub-Saharan Africa (excluding high income),pin_change,1,52.23,121
+Tanzania,TZA,Sub-Saharan Africa (excluding high income),pin_change,2,84.82,152
+Tanzania,TZA,Sub-Saharan Africa (excluding high income),pin_change,3,100.0,17
+Tanzania,TZA,Sub-Saharan Africa (excluding high income),pin_change,0,67.08,290
+Thailand,THA,East Asia & Pacific (excluding high income),pin_change,1,80.59,245
+Thailand,THA,East Asia & Pacific (excluding high income),pin_change,2,92.57,187
+Thailand,THA,East Asia & Pacific (excluding high income),pin_change,3,89.85,70
+Thailand,THA,East Asia & Pacific (excluding high income),pin_change,0,85.62,502
+Togo,TGO,Sub-Saharan Africa (excluding high income),pin_change,1,60.72,87
+Togo,TGO,Sub-Saharan Africa (excluding high income),pin_change,2,92.42,320
+Togo,TGO,Sub-Saharan Africa (excluding high income),pin_change,3,95.88,53
+Togo,TGO,Sub-Saharan Africa (excluding high income),pin_change,0,79.58,460
+Tunisia,TUN,Middle East & North Africa (excluding high income),pin_change,1,88.68,63
+Tunisia,TUN,Middle East & North Africa (excluding high income),pin_change,2,98.81,401
+Tunisia,TUN,Middle East & North Africa (excluding high income),pin_change,3,99.17,126
+Tunisia,TUN,Middle East & North Africa (excluding high income),pin_change,0,96.9,590
+Turkiye,TUR,Europe & Central Asia (excluding high income),pin_change,1,57.06,54
+Turkiye,TUR,Europe & Central Asia (excluding high income),pin_change,2,92.68,498
+Turkiye,TUR,Europe & Central Asia (excluding high income),pin_change,3,97.97,177
+Turkiye,TUR,Europe & Central Asia (excluding high income),pin_change,0,90.24,729
+Uganda,UGA,Sub-Saharan Africa (excluding high income),pin_change,1,82.25,93
+Uganda,UGA,Sub-Saharan Africa (excluding high income),pin_change,2,91.21,378
+Uganda,UGA,Sub-Saharan Africa (excluding high income),pin_change,3,100.0,7
+Uganda,UGA,Sub-Saharan Africa (excluding high income),pin_change,0,88.49,478
+Uzbekistan,UZB,Europe & Central Asia (excluding high income),pin_change,1,79.4,38
+Uzbekistan,UZB,Europe & Central Asia (excluding high income),pin_change,2,70.49,324
+Uzbekistan,UZB,Europe & Central Asia (excluding high income),pin_change,3,75.54,85
+Uzbekistan,UZB,Europe & Central Asia (excluding high income),pin_change,0,72.36,447
+"Venezuela, RB",VEN,Latin America & Caribbean (excluding high income),pin_change,1,71.45,80
+"Venezuela, RB",VEN,Latin America & Caribbean (excluding high income),pin_change,2,86.64,335
+"Venezuela, RB",VEN,Latin America & Caribbean (excluding high income),pin_change,3,88.81,171
+"Venezuela, RB",VEN,Latin America & Caribbean (excluding high income),pin_change,0,83.73,586
+Viet Nam,VNM,East Asia & Pacific (excluding high income),pin_change,1,74.77,86
+Viet Nam,VNM,East Asia & Pacific (excluding high income),pin_change,2,87.17,480
+Viet Nam,VNM,East Asia & Pacific (excluding high income),pin_change,3,90.4,94
+Viet Nam,VNM,East Asia & Pacific (excluding high income),pin_change,0,87.17,660
+West Bank and Gaza,PSE,Middle East & North Africa (excluding high income),pin_change,1,61.82,103
+West Bank and Gaza,PSE,Middle East & North Africa (excluding high income),pin_change,2,86.95,489
+West Bank and Gaza,PSE,Middle East & North Africa (excluding high income),pin_change,3,94.72,172
+West Bank and Gaza,PSE,Middle East & North Africa (excluding high income),pin_change,0,84.43,764
+Zambia,ZMB,Sub-Saharan Africa (excluding high income),pin_change,1,65.28,85
+Zambia,ZMB,Sub-Saharan Africa (excluding high income),pin_change,2,93.13,354
+Zambia,ZMB,Sub-Saharan Africa (excluding high income),pin_change,3,96.36,125
+Zambia,ZMB,Sub-Saharan Africa (excluding high income),pin_change,0,83.03,564
+Zimbabwe,ZWE,Sub-Saharan Africa (excluding high income),pin_change,1,76.88,71
+Zimbabwe,ZWE,Sub-Saharan Africa (excluding high income),pin_change,2,96.01,368
+Zimbabwe,ZWE,Sub-Saharan Africa (excluding high income),pin_change,3,90.95,39
+Zimbabwe,ZWE,Sub-Saharan Africa (excluding high income),pin_change,0,90.89,478
+Argentina,ARG,Latin America & Caribbean (excluding high income),exposure,1,23.47,150
+Argentina,ARG,Latin America & Caribbean (excluding high income),exposure,2,31.87,652
+Argentina,ARG,Latin America & Caribbean (excluding high income),exposure,3,34.23,97
+Argentina,ARG,Latin America & Caribbean (excluding high income),exposure,0,30.41,899
+Bangladesh,BGD,South Asia,exposure,1,9.97,343
+Bangladesh,BGD,South Asia,exposure,2,14.1,424
+Bangladesh,BGD,South Asia,exposure,3,12.83,23
+Bangladesh,BGD,South Asia,exposure,0,12.7,790
+Belize,BLZ,Latin America & Caribbean (excluding high income),exposure,1,13.53,192
+Belize,BLZ,Latin America & Caribbean (excluding high income),exposure,2,26.0,179
+Belize,BLZ,Latin America & Caribbean (excluding high income),exposure,3,21.72,65
+Belize,BLZ,Latin America & Caribbean (excluding high income),exposure,0,20.19,436
+Benin,BEN,Sub-Saharan Africa (excluding high income),exposure,1,13.75,451
+Benin,BEN,Sub-Saharan Africa (excluding high income),exposure,2,24.82,315
+Benin,BEN,Sub-Saharan Africa (excluding high income),exposure,3,30.88,57
+Benin,BEN,Sub-Saharan Africa (excluding high income),exposure,0,16.6,823
+Bolivia,BOL,Latin America & Caribbean (excluding high income),exposure,1,19.06,154
+Bolivia,BOL,Latin America & Caribbean (excluding high income),exposure,2,37.36,603
+Bolivia,BOL,Latin America & Caribbean (excluding high income),exposure,3,49.73,133
+Bolivia,BOL,Latin America & Caribbean (excluding high income),exposure,0,34.85,890
+Botswana,BWA,Sub-Saharan Africa (excluding high income),exposure,1,16.26,161
+Botswana,BWA,Sub-Saharan Africa (excluding high income),exposure,2,16.87,643
+Botswana,BWA,Sub-Saharan Africa (excluding high income),exposure,3,14.17,114
+Botswana,BWA,Sub-Saharan Africa (excluding high income),exposure,0,16.56,918
+Brazil,BRA,Latin America & Caribbean (excluding high income),exposure,1,27.43,288
+Brazil,BRA,Latin America & Caribbean (excluding high income),exposure,2,32.28,462
+Brazil,BRA,Latin America & Caribbean (excluding high income),exposure,3,43.14,107
+Brazil,BRA,Latin America & Caribbean (excluding high income),exposure,0,32.89,857
+Burkina Faso,BFA,Sub-Saharan Africa (excluding high income),exposure,1,9.71,576
+Burkina Faso,BFA,Sub-Saharan Africa (excluding high income),exposure,2,12.45,303
+Burkina Faso,BFA,Sub-Saharan Africa (excluding high income),exposure,3,19.36,9
+Burkina Faso,BFA,Sub-Saharan Africa (excluding high income),exposure,0,10.36,888
+Cambodia,KHM,East Asia & Pacific (excluding high income),exposure,1,7.38,683
+Cambodia,KHM,East Asia & Pacific (excluding high income),exposure,2,8.15,68
+Cambodia,KHM,East Asia & Pacific (excluding high income),exposure,3,28.53,9
+Cambodia,KHM,East Asia & Pacific (excluding high income),exposure,0,8.1,760
+Cameroon,CMR,Sub-Saharan Africa (excluding high income),exposure,1,25.28,237
+Cameroon,CMR,Sub-Saharan Africa (excluding high income),exposure,2,33.3,530
+Cameroon,CMR,Sub-Saharan Africa (excluding high income),exposure,3,50.72,39
+Cameroon,CMR,Sub-Saharan Africa (excluding high income),exposure,0,30.21,806
+Chad,TCD,Sub-Saharan Africa (excluding high income),exposure,1,14.93,322
+Chad,TCD,Sub-Saharan Africa (excluding high income),exposure,2,28.24,305
+Chad,TCD,Sub-Saharan Africa (excluding high income),exposure,3,44.49,12
+Chad,TCD,Sub-Saharan Africa (excluding high income),exposure,0,17.36,639
+Colombia,COL,Latin America & Caribbean (excluding high income),exposure,1,21.42,211
+Colombia,COL,Latin America & Caribbean (excluding high income),exposure,2,25.38,592
+Colombia,COL,Latin America & Caribbean (excluding high income),exposure,3,33.12,68
+Colombia,COL,Latin America & Caribbean (excluding high income),exposure,0,25.15,871
+Comoros,COM,Sub-Saharan Africa (excluding high income),exposure,1,11.15,284
+Comoros,COM,Sub-Saharan Africa (excluding high income),exposure,2,10.45,310
+Comoros,COM,Sub-Saharan Africa (excluding high income),exposure,3,10.43,124
+Comoros,COM,Sub-Saharan Africa (excluding high income),exposure,0,10.87,718
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa (excluding high income),exposure,1,19.36,29
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa (excluding high income),exposure,2,33.73,447
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa (excluding high income),exposure,3,39.85,199
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa (excluding high income),exposure,0,32.76,675
+"Congo, Rep.",COG,Sub-Saharan Africa (excluding high income),exposure,1,23.8,180
+"Congo, Rep.",COG,Sub-Saharan Africa (excluding high income),exposure,2,22.12,593
+"Congo, Rep.",COG,Sub-Saharan Africa (excluding high income),exposure,3,33.21,11
+"Congo, Rep.",COG,Sub-Saharan Africa (excluding high income),exposure,0,22.84,784
+Costa Rica,CRI,Latin America & Caribbean (excluding high income),exposure,1,13.36,262
+Costa Rica,CRI,Latin America & Caribbean (excluding high income),exposure,2,20.29,456
+Costa Rica,CRI,Latin America & Caribbean (excluding high income),exposure,3,24.28,189
+Costa Rica,CRI,Latin America & Caribbean (excluding high income),exposure,0,18.89,907
+Cote d'Ivoire,CIV,Sub-Saharan Africa (excluding high income),exposure,1,12.32,501
+Cote d'Ivoire,CIV,Sub-Saharan Africa (excluding high income),exposure,2,18.48,385
+Cote d'Ivoire,CIV,Sub-Saharan Africa (excluding high income),exposure,3,19.91,24
+Cote d'Ivoire,CIV,Sub-Saharan Africa (excluding high income),exposure,0,14.39,910
+Dominican Republic,DOM,Latin America & Caribbean (excluding high income),exposure,1,20.09,234
+Dominican Republic,DOM,Latin America & Caribbean (excluding high income),exposure,2,27.39,497
+Dominican Republic,DOM,Latin America & Caribbean (excluding high income),exposure,3,35.8,98
+Dominican Republic,DOM,Latin America & Caribbean (excluding high income),exposure,0,26.44,829
+Ecuador,ECU,Latin America & Caribbean (excluding high income),exposure,1,26.83,150
+Ecuador,ECU,Latin America & Caribbean (excluding high income),exposure,2,23.29,610
+Ecuador,ECU,Latin America & Caribbean (excluding high income),exposure,3,27.61,125
+Ecuador,ECU,Latin America & Caribbean (excluding high income),exposure,0,25.07,885
+"Egypt, Arab Rep.",EGY,Middle East & North Africa (excluding high income),exposure,1,8.14,284
+"Egypt, Arab Rep.",EGY,Middle East & North Africa (excluding high income),exposure,2,18.57,466
+"Egypt, Arab Rep.",EGY,Middle East & North Africa (excluding high income),exposure,3,22.27,111
+"Egypt, Arab Rep.",EGY,Middle East & North Africa (excluding high income),exposure,0,14.05,861
+El Salvador,SLV,Latin America & Caribbean (excluding high income),exposure,1,14.27,458
+El Salvador,SLV,Latin America & Caribbean (excluding high income),exposure,2,19.06,311
+El Salvador,SLV,Latin America & Caribbean (excluding high income),exposure,3,28.65,75
+El Salvador,SLV,Latin America & Caribbean (excluding high income),exposure,0,16.94,844
+Eswatini,SWZ,Sub-Saharan Africa (excluding high income),exposure,1,34.63,239
+Eswatini,SWZ,Sub-Saharan Africa (excluding high income),exposure,2,28.54,590
+Eswatini,SWZ,Sub-Saharan Africa (excluding high income),exposure,3,31.87,80
+Eswatini,SWZ,Sub-Saharan Africa (excluding high income),exposure,0,31.4,909
+Ethiopia,ETH,Sub-Saharan Africa (excluding high income),exposure,1,4.54,357
+Ethiopia,ETH,Sub-Saharan Africa (excluding high income),exposure,2,6.88,295
+Ethiopia,ETH,Sub-Saharan Africa (excluding high income),exposure,3,20.17,49
+Ethiopia,ETH,Sub-Saharan Africa (excluding high income),exposure,0,5.66,701
+Gabon,GAB,Sub-Saharan Africa (excluding high income),exposure,1,40.02,278
+Gabon,GAB,Sub-Saharan Africa (excluding high income),exposure,2,42.93,559
+Gabon,GAB,Sub-Saharan Africa (excluding high income),exposure,3,47.49,61
+Gabon,GAB,Sub-Saharan Africa (excluding high income),exposure,0,41.71,898
+"Gambia, The",GMB,Sub-Saharan Africa (excluding high income),exposure,1,13.28,307
+"Gambia, The",GMB,Sub-Saharan Africa (excluding high income),exposure,2,20.34,483
+"Gambia, The",GMB,Sub-Saharan Africa (excluding high income),exposure,3,22.08,48
+"Gambia, The",GMB,Sub-Saharan Africa (excluding high income),exposure,0,16.54,838
+Ghana,GHA,Sub-Saharan Africa (excluding high income),exposure,1,36.28,208
+Ghana,GHA,Sub-Saharan Africa (excluding high income),exposure,2,48.3,575
+Ghana,GHA,Sub-Saharan Africa (excluding high income),exposure,3,46.18,114
+Ghana,GHA,Sub-Saharan Africa (excluding high income),exposure,0,44.1,897
+Guatemala,GTM,Latin America & Caribbean (excluding high income),exposure,1,14.36,374
+Guatemala,GTM,Latin America & Caribbean (excluding high income),exposure,2,19.21,368
+Guatemala,GTM,Latin America & Caribbean (excluding high income),exposure,3,34.02,53
+Guatemala,GTM,Latin America & Caribbean (excluding high income),exposure,0,17.38,795
+Guinea,GIN,Sub-Saharan Africa (excluding high income),exposure,1,25.0,475
+Guinea,GIN,Sub-Saharan Africa (excluding high income),exposure,2,36.87,283
+Guinea,GIN,Sub-Saharan Africa (excluding high income),exposure,3,52.64,97
+Guinea,GIN,Sub-Saharan Africa (excluding high income),exposure,0,28.75,855
+Honduras,HND,Latin America & Caribbean (excluding high income),exposure,1,18.11,437
+Honduras,HND,Latin America & Caribbean (excluding high income),exposure,2,18.15,324
+Honduras,HND,Latin America & Caribbean (excluding high income),exposure,3,34.99,47
+Honduras,HND,Latin America & Caribbean (excluding high income),exposure,0,19.03,808
+India,IND,South Asia,exposure,1,8.4,1010
+India,IND,South Asia,exposure,2,9.03,853
+India,IND,South Asia,exposure,3,17.94,281
+India,IND,South Asia,exposure,0,9.36,2144
+Indonesia,IDN,East Asia & Pacific (excluding high income),exposure,1,15.46,221
+Indonesia,IDN,East Asia & Pacific (excluding high income),exposure,2,19.27,586
+Indonesia,IDN,East Asia & Pacific (excluding high income),exposure,3,23.12,41
+Indonesia,IDN,East Asia & Pacific (excluding high income),exposure,0,18.47,848
+Iraq,IRQ,Middle East & North Africa (excluding high income),exposure,1,4.21,306
+Iraq,IRQ,Middle East & North Africa (excluding high income),exposure,2,9.74,395
+Iraq,IRQ,Middle East & North Africa (excluding high income),exposure,3,17.28,219
+Iraq,IRQ,Middle East & North Africa (excluding high income),exposure,0,7.95,920
+Jordan,JOR,Middle East & North Africa (excluding high income),exposure,1,15.37,188
+Jordan,JOR,Middle East & North Africa (excluding high income),exposure,2,20.25,584
+Jordan,JOR,Middle East & North Africa (excluding high income),exposure,3,25.76,124
+Jordan,JOR,Middle East & North Africa (excluding high income),exposure,0,20.0,896
+Kenya,KEN,Sub-Saharan Africa (excluding high income),exposure,1,52.1,229
+Kenya,KEN,Sub-Saharan Africa (excluding high income),exposure,2,51.69,636
+Kenya,KEN,Sub-Saharan Africa (excluding high income),exposure,3,76.06,67
+Kenya,KEN,Sub-Saharan Africa (excluding high income),exposure,0,53.13,932
+Kyrgyz Republic,KGZ,Europe & Central Asia (excluding high income),exposure,1,8.7,107
+Kyrgyz Republic,KGZ,Europe & Central Asia (excluding high income),exposure,2,11.68,648
+Kyrgyz Republic,KGZ,Europe & Central Asia (excluding high income),exposure,3,12.48,187
+Kyrgyz Republic,KGZ,Europe & Central Asia (excluding high income),exposure,0,11.45,942
+Lao PDR,LAO,East Asia & Pacific (excluding high income),exposure,1,9.46,422
+Lao PDR,LAO,East Asia & Pacific (excluding high income),exposure,2,12.38,272
+Lao PDR,LAO,East Asia & Pacific (excluding high income),exposure,3,10.42,150
+Lao PDR,LAO,East Asia & Pacific (excluding high income),exposure,0,10.21,844
+Lebanon,LBN,Middle East & North Africa (excluding high income),exposure,1,7.13,218
+Lebanon,LBN,Middle East & North Africa (excluding high income),exposure,2,7.71,562
+Lebanon,LBN,Middle East & North Africa (excluding high income),exposure,3,14.68,176
+Lebanon,LBN,Middle East & North Africa (excluding high income),exposure,0,8.53,956
+Liberia,LBR,Sub-Saharan Africa (excluding high income),exposure,1,22.84,363
+Liberia,LBR,Sub-Saharan Africa (excluding high income),exposure,2,36.95,356
+Liberia,LBR,Sub-Saharan Africa (excluding high income),exposure,3,57.03,20
+Liberia,LBR,Sub-Saharan Africa (excluding high income),exposure,0,29.08,739
+Madagascar,MDG,Sub-Saharan Africa (excluding high income),exposure,1,31.72,290
+Madagascar,MDG,Sub-Saharan Africa (excluding high income),exposure,2,36.11,203
+Madagascar,MDG,Sub-Saharan Africa (excluding high income),exposure,3,68.19,6
+Madagascar,MDG,Sub-Saharan Africa (excluding high income),exposure,0,33.72,499
+Malawi,MWI,Sub-Saharan Africa (excluding high income),exposure,1,25.01,329
+Malawi,MWI,Sub-Saharan Africa (excluding high income),exposure,2,26.55,303
+Malawi,MWI,Sub-Saharan Africa (excluding high income),exposure,3,29.98,8
+Malawi,MWI,Sub-Saharan Africa (excluding high income),exposure,0,25.55,640
+Malaysia,MYS,East Asia & Pacific (excluding high income),exposure,1,18.85,137
+Malaysia,MYS,East Asia & Pacific (excluding high income),exposure,2,33.94,608
+Malaysia,MYS,East Asia & Pacific (excluding high income),exposure,3,36.36,179
+Malaysia,MYS,East Asia & Pacific (excluding high income),exposure,0,31.72,924
+Mali,MLI,Sub-Saharan Africa (excluding high income),exposure,1,20.27,542
+Mali,MLI,Sub-Saharan Africa (excluding high income),exposure,2,37.47,308
+Mali,MLI,Sub-Saharan Africa (excluding high income),exposure,3,43.95,40
+Mali,MLI,Sub-Saharan Africa (excluding high income),exposure,0,24.35,890
+Mauritania,MRT,Sub-Saharan Africa (excluding high income),exposure,1,11.73,376
+Mauritania,MRT,Sub-Saharan Africa (excluding high income),exposure,2,13.94,485
+Mauritania,MRT,Sub-Saharan Africa (excluding high income),exposure,3,30.64,20
+Mauritania,MRT,Sub-Saharan Africa (excluding high income),exposure,0,12.52,881
+Mexico,MEX,Latin America & Caribbean (excluding high income),exposure,1,23.04,176
+Mexico,MEX,Latin America & Caribbean (excluding high income),exposure,2,24.08,536
+Mexico,MEX,Latin America & Caribbean (excluding high income),exposure,3,31.68,118
+Mexico,MEX,Latin America & Caribbean (excluding high income),exposure,0,25.7,830
+Mongolia,MNG,East Asia & Pacific (excluding high income),exposure,1,5.27,252
+Mongolia,MNG,East Asia & Pacific (excluding high income),exposure,2,8.18,489
+Mongolia,MNG,East Asia & Pacific (excluding high income),exposure,3,17.74,240
+Mongolia,MNG,East Asia & Pacific (excluding high income),exposure,0,9.42,981
+Morocco,MAR,Middle East & North Africa (excluding high income),exposure,1,5.91,565
+Morocco,MAR,Middle East & North Africa (excluding high income),exposure,2,8.26,272
+Morocco,MAR,Middle East & North Africa (excluding high income),exposure,3,21.23,77
+Morocco,MAR,Middle East & North Africa (excluding high income),exposure,0,7.77,914
+Mozambique,MOZ,Sub-Saharan Africa (excluding high income),exposure,1,60.58,268
+Mozambique,MOZ,Sub-Saharan Africa (excluding high income),exposure,2,74.29,494
+Mozambique,MOZ,Sub-Saharan Africa (excluding high income),exposure,3,,0
+Mozambique,MOZ,Sub-Saharan Africa (excluding high income),exposure,0,65.27,762
+Namibia,NAM,Sub-Saharan Africa (excluding high income),exposure,1,21.02,144
+Namibia,NAM,Sub-Saharan Africa (excluding high income),exposure,2,12.83,550
+Namibia,NAM,Sub-Saharan Africa (excluding high income),exposure,3,19.11,157
+Namibia,NAM,Sub-Saharan Africa (excluding high income),exposure,0,15.96,851
+Nepal,NPL,South Asia,exposure,1,4.07,485
+Nepal,NPL,South Asia,exposure,2,11.73,297
+Nepal,NPL,South Asia,exposure,3,13.59,39
+Nepal,NPL,South Asia,exposure,0,6.34,821
+Nicaragua,NIC,Latin America & Caribbean (excluding high income),exposure,1,7.19,212
+Nicaragua,NIC,Latin America & Caribbean (excluding high income),exposure,2,15.71,539
+Nicaragua,NIC,Latin America & Caribbean (excluding high income),exposure,3,16.03,227
+Nicaragua,NIC,Latin America & Caribbean (excluding high income),exposure,0,11.95,978
+Niger,NER,Sub-Saharan Africa (excluding high income),exposure,1,12.74,423
+Niger,NER,Sub-Saharan Africa (excluding high income),exposure,2,23.76,177
+Niger,NER,Sub-Saharan Africa (excluding high income),exposure,3,0.0,1
+Niger,NER,Sub-Saharan Africa (excluding high income),exposure,0,13.72,601
+Nigeria,NGA,Sub-Saharan Africa (excluding high income),exposure,1,15.81,120
+Nigeria,NGA,Sub-Saharan Africa (excluding high income),exposure,2,14.16,764
+Nigeria,NGA,Sub-Saharan Africa (excluding high income),exposure,3,19.48,29
+Nigeria,NGA,Sub-Saharan Africa (excluding high income),exposure,0,14.87,913
+Pakistan,PAK,South Asia,exposure,1,11.98,306
+Pakistan,PAK,South Asia,exposure,2,27.12,317
+Pakistan,PAK,South Asia,exposure,3,40.07,50
+Pakistan,PAK,South Asia,exposure,0,18.89,673
+Panama,PAN,High income,exposure,1,24.72,115
+Panama,PAN,High income,exposure,2,29.21,573
+Panama,PAN,High income,exposure,3,27.84,147
+Panama,PAN,High income,exposure,0,28.21,835
+Paraguay,PRY,Latin America & Caribbean (excluding high income),exposure,1,29.48,330
+Paraguay,PRY,Latin America & Caribbean (excluding high income),exposure,2,36.43,436
+Paraguay,PRY,Latin America & Caribbean (excluding high income),exposure,3,44.77,156
+Paraguay,PRY,Latin America & Caribbean (excluding high income),exposure,0,35.84,922
+Peru,PER,Latin America & Caribbean (excluding high income),exposure,1,20.08,118
+Peru,PER,Latin America & Caribbean (excluding high income),exposure,2,27.93,639
+Peru,PER,Latin America & Caribbean (excluding high income),exposure,3,23.86,99
+Peru,PER,Latin America & Caribbean (excluding high income),exposure,0,26.06,856
+Philippines,PHL,East Asia & Pacific (excluding high income),exposure,1,34.08,244
+Philippines,PHL,East Asia & Pacific (excluding high income),exposure,2,28.78,478
+Philippines,PHL,East Asia & Pacific (excluding high income),exposure,3,42.24,74
+Philippines,PHL,East Asia & Pacific (excluding high income),exposure,0,31.78,796
+Senegal,SEN,Sub-Saharan Africa (excluding high income),exposure,1,32.72,394
+Senegal,SEN,Sub-Saharan Africa (excluding high income),exposure,2,24.89,457
+Senegal,SEN,Sub-Saharan Africa (excluding high income),exposure,3,31.22,51
+Senegal,SEN,Sub-Saharan Africa (excluding high income),exposure,0,30.5,902
+Sierra Leone,SLE,Sub-Saharan Africa (excluding high income),exposure,1,16.96,254
+Sierra Leone,SLE,Sub-Saharan Africa (excluding high income),exposure,2,28.38,333
+Sierra Leone,SLE,Sub-Saharan Africa (excluding high income),exposure,3,22.71,51
+Sierra Leone,SLE,Sub-Saharan Africa (excluding high income),exposure,0,21.88,638
+South Africa,ZAF,Sub-Saharan Africa (excluding high income),exposure,1,11.59,106
+South Africa,ZAF,Sub-Saharan Africa (excluding high income),exposure,2,13.45,591
+South Africa,ZAF,Sub-Saharan Africa (excluding high income),exposure,3,14.55,92
+South Africa,ZAF,Sub-Saharan Africa (excluding high income),exposure,0,13.17,789
+Sri Lanka,LKA,South Asia,exposure,1,1.7,202
+Sri Lanka,LKA,South Asia,exposure,2,4.97,551
+Sri Lanka,LKA,South Asia,exposure,3,0.0,6
+Sri Lanka,LKA,South Asia,exposure,0,4.1,759
+Tajikistan,TJK,Europe & Central Asia (excluding high income),exposure,1,0.33,149
+Tajikistan,TJK,Europe & Central Asia (excluding high income),exposure,2,2.28,431
+Tajikistan,TJK,Europe & Central Asia (excluding high income),exposure,3,7.52,238
+Tajikistan,TJK,Europe & Central Asia (excluding high income),exposure,0,2.54,818
+Tanzania,TZA,Sub-Saharan Africa (excluding high income),exposure,1,68.53,508
+Tanzania,TZA,Sub-Saharan Africa (excluding high income),exposure,2,77.95,286
+Tanzania,TZA,Sub-Saharan Africa (excluding high income),exposure,3,78.0,17
+Tanzania,TZA,Sub-Saharan Africa (excluding high income),exposure,0,70.88,811
+Thailand,THA,East Asia & Pacific (excluding high income),exposure,1,31.53,494
+Thailand,THA,East Asia & Pacific (excluding high income),exposure,2,44.93,243
+Thailand,THA,East Asia & Pacific (excluding high income),exposure,3,56.08,81
+Thailand,THA,East Asia & Pacific (excluding high income),exposure,0,37.33,818
+Togo,TGO,Sub-Saharan Africa (excluding high income),exposure,1,20.88,269
+Togo,TGO,Sub-Saharan Africa (excluding high income),exposure,2,24.64,535
+Togo,TGO,Sub-Saharan Africa (excluding high income),exposure,3,30.48,67
+Togo,TGO,Sub-Saharan Africa (excluding high income),exposure,0,22.76,871
+Tunisia,TUN,Middle East & North Africa (excluding high income),exposure,1,4.55,308
+Tunisia,TUN,Middle East & North Africa (excluding high income),exposure,2,5.29,516
+Tunisia,TUN,Middle East & North Africa (excluding high income),exposure,3,5.61,141
+Tunisia,TUN,Middle East & North Africa (excluding high income),exposure,0,5.0,965
+Turkiye,TUR,Europe & Central Asia (excluding high income),exposure,1,6.2,160
+Turkiye,TUR,Europe & Central Asia (excluding high income),exposure,2,16.43,602
+Turkiye,TUR,Europe & Central Asia (excluding high income),exposure,3,29.04,213
+Turkiye,TUR,Europe & Central Asia (excluding high income),exposure,0,16.65,975
+Uganda,UGA,Sub-Saharan Africa (excluding high income),exposure,1,48.51,267
+Uganda,UGA,Sub-Saharan Africa (excluding high income),exposure,2,46.62,568
+Uganda,UGA,Sub-Saharan Africa (excluding high income),exposure,3,49.09,7
+Uganda,UGA,Sub-Saharan Africa (excluding high income),exposure,0,47.47,842
+Uzbekistan,UZB,Europe & Central Asia (excluding high income),exposure,1,4.99,81
+Uzbekistan,UZB,Europe & Central Asia (excluding high income),exposure,2,3.74,617
+Uzbekistan,UZB,Europe & Central Asia (excluding high income),exposure,3,6.86,134
+Uzbekistan,UZB,Europe & Central Asia (excluding high income),exposure,0,4.37,832
+"Venezuela, RB",VEN,Latin America & Caribbean (excluding high income),exposure,1,25.41,133
+"Venezuela, RB",VEN,Latin America & Caribbean (excluding high income),exposure,2,29.92,429
+"Venezuela, RB",VEN,Latin America & Caribbean (excluding high income),exposure,3,36.37,223
+"Venezuela, RB",VEN,Latin America & Caribbean (excluding high income),exposure,0,30.05,785
+Viet Nam,VNM,East Asia & Pacific (excluding high income),exposure,1,5.67,197
+Viet Nam,VNM,East Asia & Pacific (excluding high income),exposure,2,8.17,662
+Viet Nam,VNM,East Asia & Pacific (excluding high income),exposure,3,11.54,108
+Viet Nam,VNM,East Asia & Pacific (excluding high income),exposure,0,8.46,967
+West Bank and Gaza,PSE,Middle East & North Africa (excluding high income),exposure,1,12.05,166
+West Bank and Gaza,PSE,Middle East & North Africa (excluding high income),exposure,2,9.61,582
+West Bank and Gaza,PSE,Middle East & North Africa (excluding high income),exposure,3,6.72,206
+West Bank and Gaza,PSE,Middle East & North Africa (excluding high income),exposure,0,9.66,954
+Zambia,ZMB,Sub-Saharan Africa (excluding high income),exposure,1,47.25,195
+Zambia,ZMB,Sub-Saharan Africa (excluding high income),exposure,2,64.5,534
+Zambia,ZMB,Sub-Saharan Africa (excluding high income),exposure,3,71.19,138
+Zambia,ZMB,Sub-Saharan Africa (excluding high income),exposure,0,56.76,867
+Zimbabwe,ZWE,Sub-Saharan Africa (excluding high income),exposure,1,3.51,182
+Zimbabwe,ZWE,Sub-Saharan Africa (excluding high income),exposure,2,4.19,606
+Zimbabwe,ZWE,Sub-Saharan Africa (excluding high income),exposure,3,7.2,57
+Zimbabwe,ZWE,Sub-Saharan Africa (excluding high income),exposure,0,4.11,845
+Argentina,ARG,Latin America & Caribbean (excluding high income),victim,1,1.3,36
+Argentina,ARG,Latin America & Caribbean (excluding high income),victim,2,2.22,213
+Argentina,ARG,Latin America & Caribbean (excluding high income),victim,3,0.0,32
+Argentina,ARG,Latin America & Caribbean (excluding high income),victim,0,1.78,281
+Bangladesh,BGD,South Asia,victim,1,14.67,29
+Bangladesh,BGD,South Asia,victim,2,17.94,54
+Bangladesh,BGD,South Asia,victim,3,0.0,3
+Bangladesh,BGD,South Asia,victim,0,16.39,86
+Belize,BLZ,Latin America & Caribbean (excluding high income),victim,1,0.94,25
+Belize,BLZ,Latin America & Caribbean (excluding high income),victim,2,1.4,40
+Belize,BLZ,Latin America & Caribbean (excluding high income),victim,3,6.91,11
+Belize,BLZ,Latin America & Caribbean (excluding high income),victim,0,2.04,76
+Benin,BEN,Sub-Saharan Africa (excluding high income),victim,1,13.6,73
+Benin,BEN,Sub-Saharan Africa (excluding high income),victim,2,11.73,79
+Benin,BEN,Sub-Saharan Africa (excluding high income),victim,3,23.35,19
+Benin,BEN,Sub-Saharan Africa (excluding high income),victim,0,13.39,171
+Bolivia,BOL,Latin America & Caribbean (excluding high income),victim,1,6.32,37
+Bolivia,BOL,Latin America & Caribbean (excluding high income),victim,2,2.26,226
+Bolivia,BOL,Latin America & Caribbean (excluding high income),victim,3,5.82,62
+Bolivia,BOL,Latin America & Caribbean (excluding high income),victim,0,3.64,325
+Botswana,BWA,Sub-Saharan Africa (excluding high income),victim,1,4.21,28
+Botswana,BWA,Sub-Saharan Africa (excluding high income),victim,2,11.02,106
+Botswana,BWA,Sub-Saharan Africa (excluding high income),victim,3,4.09,19
+Botswana,BWA,Sub-Saharan Africa (excluding high income),victim,0,8.72,153
+Brazil,BRA,Latin America & Caribbean (excluding high income),victim,1,4.62,78
+Brazil,BRA,Latin America & Caribbean (excluding high income),victim,2,2.65,151
+Brazil,BRA,Latin America & Caribbean (excluding high income),victim,3,1.12,45
+Brazil,BRA,Latin America & Caribbean (excluding high income),victim,0,2.74,274
+Burkina Faso,BFA,Sub-Saharan Africa (excluding high income),victim,1,17.8,55
+Burkina Faso,BFA,Sub-Saharan Africa (excluding high income),victim,2,18.9,41
+Burkina Faso,BFA,Sub-Saharan Africa (excluding high income),victim,3,52.09,2
+Burkina Faso,BFA,Sub-Saharan Africa (excluding high income),victim,0,18.29,98
+Cambodia,KHM,East Asia & Pacific (excluding high income),victim,1,2.33,55
+Cambodia,KHM,East Asia & Pacific (excluding high income),victim,2,14.54,6
+Cambodia,KHM,East Asia & Pacific (excluding high income),victim,3,0.0,2
+Cambodia,KHM,East Asia & Pacific (excluding high income),victim,0,4.43,63
+Cameroon,CMR,Sub-Saharan Africa (excluding high income),victim,1,10.36,59
+Cameroon,CMR,Sub-Saharan Africa (excluding high income),victim,2,6.67,184
+Cameroon,CMR,Sub-Saharan Africa (excluding high income),victim,3,19.35,21
+Cameroon,CMR,Sub-Saharan Africa (excluding high income),victim,0,8.56,264
+Chad,TCD,Sub-Saharan Africa (excluding high income),victim,1,33.35,50
+Chad,TCD,Sub-Saharan Africa (excluding high income),victim,2,8.82,83
+Chad,TCD,Sub-Saharan Africa (excluding high income),victim,3,0.0,4
+Chad,TCD,Sub-Saharan Africa (excluding high income),victim,0,26.12,137
+Colombia,COL,Latin America & Caribbean (excluding high income),victim,1,7.06,48
+Colombia,COL,Latin America & Caribbean (excluding high income),victim,2,3.81,148
+Colombia,COL,Latin America & Caribbean (excluding high income),victim,3,3.89,22
+Colombia,COL,Latin America & Caribbean (excluding high income),victim,0,4.43,218
+Comoros,COM,Sub-Saharan Africa (excluding high income),victim,1,45.99,29
+Comoros,COM,Sub-Saharan Africa (excluding high income),victim,2,23.96,29
+Comoros,COM,Sub-Saharan Africa (excluding high income),victim,3,4.58,14
+Comoros,COM,Sub-Saharan Africa (excluding high income),victim,0,36.26,72
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa (excluding high income),victim,1,0.0,8
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa (excluding high income),victim,2,5.3,125
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa (excluding high income),victim,3,9.78,74
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa (excluding high income),victim,0,5.75,207
+"Congo, Rep.",COG,Sub-Saharan Africa (excluding high income),victim,1,11.88,36
+"Congo, Rep.",COG,Sub-Saharan Africa (excluding high income),victim,2,11.07,150
+"Congo, Rep.",COG,Sub-Saharan Africa (excluding high income),victim,3,22.76,5
+"Congo, Rep.",COG,Sub-Saharan Africa (excluding high income),victim,0,11.51,191
+Costa Rica,CRI,Latin America & Caribbean (excluding high income),victim,1,0.0,36
+Costa Rica,CRI,Latin America & Caribbean (excluding high income),victim,2,2.23,97
+Costa Rica,CRI,Latin America & Caribbean (excluding high income),victim,3,4.58,43
+Costa Rica,CRI,Latin America & Caribbean (excluding high income),victim,0,2.33,176
+Cote d'Ivoire,CIV,Sub-Saharan Africa (excluding high income),victim,1,20.28,57
+Cote d'Ivoire,CIV,Sub-Saharan Africa (excluding high income),victim,2,11.62,74
+Cote d'Ivoire,CIV,Sub-Saharan Africa (excluding high income),victim,3,33.36,5
+Cote d'Ivoire,CIV,Sub-Saharan Africa (excluding high income),victim,0,17.17,136
+Dominican Republic,DOM,Latin America & Caribbean (excluding high income),victim,1,3.22,46
+Dominican Republic,DOM,Latin America & Caribbean (excluding high income),victim,2,3.23,125
+Dominican Republic,DOM,Latin America & Caribbean (excluding high income),victim,3,0.0,34
+Dominican Republic,DOM,Latin America & Caribbean (excluding high income),victim,0,2.61,205
+Ecuador,ECU,Latin America & Caribbean (excluding high income),victim,1,7.78,41
+Ecuador,ECU,Latin America & Caribbean (excluding high income),victim,2,11.11,141
+Ecuador,ECU,Latin America & Caribbean (excluding high income),victim,3,8.1,35
+Ecuador,ECU,Latin America & Caribbean (excluding high income),victim,0,9.51,217
+"Egypt, Arab Rep.",EGY,Middle East & North Africa (excluding high income),victim,1,0.0,24
+"Egypt, Arab Rep.",EGY,Middle East & North Africa (excluding high income),victim,2,1.18,87
+"Egypt, Arab Rep.",EGY,Middle East & North Africa (excluding high income),victim,3,6.49,27
+"Egypt, Arab Rep.",EGY,Middle East & North Africa (excluding high income),victim,0,2.24,138
+El Salvador,SLV,Latin America & Caribbean (excluding high income),victim,1,0.0,57
+El Salvador,SLV,Latin America & Caribbean (excluding high income),victim,2,0.0,70
+El Salvador,SLV,Latin America & Caribbean (excluding high income),victim,3,2.91,20
+El Salvador,SLV,Latin America & Caribbean (excluding high income),victim,0,0.42,147
+Eswatini,SWZ,Sub-Saharan Africa (excluding high income),victim,1,20.07,85
+Eswatini,SWZ,Sub-Saharan Africa (excluding high income),victim,2,13.59,177
+Eswatini,SWZ,Sub-Saharan Africa (excluding high income),victim,3,8.96,24
+Eswatini,SWZ,Sub-Saharan Africa (excluding high income),victim,0,16.59,286
+Ethiopia,ETH,Sub-Saharan Africa (excluding high income),victim,1,20.64,19
+Ethiopia,ETH,Sub-Saharan Africa (excluding high income),victim,2,16.8,24
+Ethiopia,ETH,Sub-Saharan Africa (excluding high income),victim,3,15.11,10
+Ethiopia,ETH,Sub-Saharan Africa (excluding high income),victim,0,18.78,53
+Gabon,GAB,Sub-Saharan Africa (excluding high income),victim,1,11.69,112
+Gabon,GAB,Sub-Saharan Africa (excluding high income),victim,2,10.94,251
+Gabon,GAB,Sub-Saharan Africa (excluding high income),victim,3,20.84,28
+Gabon,GAB,Sub-Saharan Africa (excluding high income),victim,0,11.63,391
+"Gambia, The",GMB,Sub-Saharan Africa (excluding high income),victim,1,8.04,44
+"Gambia, The",GMB,Sub-Saharan Africa (excluding high income),victim,2,4.76,86
+"Gambia, The",GMB,Sub-Saharan Africa (excluding high income),victim,3,7.5,8
+"Gambia, The",GMB,Sub-Saharan Africa (excluding high income),victim,0,6.31,138
+Ghana,GHA,Sub-Saharan Africa (excluding high income),victim,1,12.53,83
+Ghana,GHA,Sub-Saharan Africa (excluding high income),victim,2,15.87,281
+Ghana,GHA,Sub-Saharan Africa (excluding high income),victim,3,24.2,51
+Ghana,GHA,Sub-Saharan Africa (excluding high income),victim,0,15.57,415
+Guatemala,GTM,Latin America & Caribbean (excluding high income),victim,1,5.79,55
+Guatemala,GTM,Latin America & Caribbean (excluding high income),victim,2,1.78,81
+Guatemala,GTM,Latin America & Caribbean (excluding high income),victim,3,13.91,19
+Guatemala,GTM,Latin America & Caribbean (excluding high income),victim,0,4.34,155
+Guinea,GIN,Sub-Saharan Africa (excluding high income),victim,1,6.83,130
+Guinea,GIN,Sub-Saharan Africa (excluding high income),victim,2,21.07,94
+Guinea,GIN,Sub-Saharan Africa (excluding high income),victim,3,18.86,49
+Guinea,GIN,Sub-Saharan Africa (excluding high income),victim,0,11.22,273
+India,IND,South Asia,victim,1,19.23,88
+India,IND,South Asia,victim,2,22.66,83
+India,IND,South Asia,victim,3,23.61,48
+India,IND,South Asia,victim,0,20.97,219
+Indonesia,IDN,East Asia & Pacific (excluding high income),victim,1,0.0,34
+Indonesia,IDN,East Asia & Pacific (excluding high income),victim,2,1.82,115
+Indonesia,IDN,East Asia & Pacific (excluding high income),victim,3,15.23,10
+Indonesia,IDN,East Asia & Pacific (excluding high income),victim,0,2.73,159
+Iraq,IRQ,Middle East & North Africa (excluding high income),victim,1,10.94,16
+Iraq,IRQ,Middle East & North Africa (excluding high income),victim,2,13.49,39
+Iraq,IRQ,Middle East & North Africa (excluding high income),victim,3,5.38,40
+Iraq,IRQ,Middle East & North Africa (excluding high income),victim,0,10.42,95
+Jordan,JOR,Middle East & North Africa (excluding high income),victim,1,19.26,19
+Jordan,JOR,Middle East & North Africa (excluding high income),victim,2,3.47,114
+Jordan,JOR,Middle East & North Africa (excluding high income),victim,3,2.69,34
+Jordan,JOR,Middle East & North Africa (excluding high income),victim,0,5.77,167
+Kenya,KEN,Sub-Saharan Africa (excluding high income),victim,1,5.94,117
+Kenya,KEN,Sub-Saharan Africa (excluding high income),victim,2,7.32,348
+Kenya,KEN,Sub-Saharan Africa (excluding high income),victim,3,1.15,49
+Kenya,KEN,Sub-Saharan Africa (excluding high income),victim,0,6.43,514
+Kyrgyz Republic,KGZ,Europe & Central Asia (excluding high income),victim,1,0.0,10
+Kyrgyz Republic,KGZ,Europe & Central Asia (excluding high income),victim,2,7.21,70
+Kyrgyz Republic,KGZ,Europe & Central Asia (excluding high income),victim,3,8.0,24
+Kyrgyz Republic,KGZ,Europe & Central Asia (excluding high income),victim,0,6.66,104
+Lao PDR,LAO,East Asia & Pacific (excluding high income),victim,1,11.8,31
+Lao PDR,LAO,East Asia & Pacific (excluding high income),victim,2,6.13,33
+Lao PDR,LAO,East Asia & Pacific (excluding high income),victim,3,5.77,16
+Lao PDR,LAO,East Asia & Pacific (excluding high income),victim,0,9.61,80
+Lebanon,LBN,Middle East & North Africa (excluding high income),victim,1,0.0,14
+Lebanon,LBN,Middle East & North Africa (excluding high income),victim,2,19.15,45
+Lebanon,LBN,Middle East & North Africa (excluding high income),victim,3,30.48,22
+Lebanon,LBN,Middle East & North Africa (excluding high income),victim,0,17.07,81
+Liberia,LBR,Sub-Saharan Africa (excluding high income),victim,1,11.19,81
+Liberia,LBR,Sub-Saharan Africa (excluding high income),victim,2,11.38,134
+Liberia,LBR,Sub-Saharan Africa (excluding high income),victim,3,0.0,10
+Liberia,LBR,Sub-Saharan Africa (excluding high income),victim,0,10.84,225
+Madagascar,MDG,Sub-Saharan Africa (excluding high income),victim,1,3.48,87
+Madagascar,MDG,Sub-Saharan Africa (excluding high income),victim,2,9.03,78
+Madagascar,MDG,Sub-Saharan Africa (excluding high income),victim,3,0.0,4
+Madagascar,MDG,Sub-Saharan Africa (excluding high income),victim,0,5.55,169
+Malawi,MWI,Sub-Saharan Africa (excluding high income),victim,1,5.66,88
+Malawi,MWI,Sub-Saharan Africa (excluding high income),victim,2,1.08,82
+Malawi,MWI,Sub-Saharan Africa (excluding high income),victim,3,56.12,3
+Malawi,MWI,Sub-Saharan Africa (excluding high income),victim,0,4.51,173
+Malaysia,MYS,East Asia & Pacific (excluding high income),victim,1,0.0,28
+Malaysia,MYS,East Asia & Pacific (excluding high income),victim,2,0.7,202
+Malaysia,MYS,East Asia & Pacific (excluding high income),victim,3,2.1,68
+Malaysia,MYS,East Asia & Pacific (excluding high income),victim,0,0.89,298
+Mali,MLI,Sub-Saharan Africa (excluding high income),victim,1,15.68,118
+Mali,MLI,Sub-Saharan Africa (excluding high income),victim,2,10.84,112
+Mali,MLI,Sub-Saharan Africa (excluding high income),victim,3,0.0,15
+Mali,MLI,Sub-Saharan Africa (excluding high income),victim,0,13.47,245
+Mauritania,MRT,Sub-Saharan Africa (excluding high income),victim,1,27.17,41
+Mauritania,MRT,Sub-Saharan Africa (excluding high income),victim,2,40.71,67
+Mauritania,MRT,Sub-Saharan Africa (excluding high income),victim,3,47.45,7
+Mauritania,MRT,Sub-Saharan Africa (excluding high income),victim,0,31.77,115
+Mexico,MEX,Latin America & Caribbean (excluding high income),victim,1,7.43,38
+Mexico,MEX,Latin America & Caribbean (excluding high income),victim,2,4.5,128
+Mexico,MEX,Latin America & Caribbean (excluding high income),victim,3,0.0,38
+Mexico,MEX,Latin America & Caribbean (excluding high income),victim,0,3.73,204
+Mongolia,MNG,East Asia & Pacific (excluding high income),victim,1,11.36,15
+Mongolia,MNG,East Asia & Pacific (excluding high income),victim,2,7.07,42
+Mongolia,MNG,East Asia & Pacific (excluding high income),victim,3,10.93,41
+Mongolia,MNG,East Asia & Pacific (excluding high income),victim,0,9.31,98
+Morocco,MAR,Middle East & North Africa (excluding high income),victim,1,10.36,34
+Morocco,MAR,Middle East & North Africa (excluding high income),victim,2,1.22,22
+Morocco,MAR,Middle East & North Africa (excluding high income),victim,3,0.0,13
+Morocco,MAR,Middle East & North Africa (excluding high income),victim,0,5.33,69
+Mozambique,MOZ,Sub-Saharan Africa (excluding high income),victim,1,8.57,156
+Mozambique,MOZ,Sub-Saharan Africa (excluding high income),victim,2,5.7,372
+Mozambique,MOZ,Sub-Saharan Africa (excluding high income),victim,3,,0
+Mozambique,MOZ,Sub-Saharan Africa (excluding high income),victim,0,7.45,528
+Namibia,NAM,Sub-Saharan Africa (excluding high income),victim,1,1.19,29
+Namibia,NAM,Sub-Saharan Africa (excluding high income),victim,2,10.0,81
+Namibia,NAM,Sub-Saharan Africa (excluding high income),victim,3,23.08,29
+Namibia,NAM,Sub-Saharan Africa (excluding high income),victim,0,8.03,139
+Nepal,NPL,South Asia,victim,1,7.04,16
+Nepal,NPL,South Asia,victim,2,11.31,39
+Nepal,NPL,South Asia,victim,3,0.0,5
+Nepal,NPL,South Asia,victim,0,8.68,60
+Nicaragua,NIC,Latin America & Caribbean (excluding high income),victim,1,0.0,17
+Nicaragua,NIC,Latin America & Caribbean (excluding high income),victim,2,0.79,73
+Nicaragua,NIC,Latin America & Caribbean (excluding high income),victim,3,4.62,36
+Nicaragua,NIC,Latin America & Caribbean (excluding high income),victim,0,1.39,126
+Niger,NER,Sub-Saharan Africa (excluding high income),victim,1,16.28,52
+Niger,NER,Sub-Saharan Africa (excluding high income),victim,2,30.52,40
+Niger,NER,Sub-Saharan Africa (excluding high income),victim,3,,0
+Niger,NER,Sub-Saharan Africa (excluding high income),victim,0,18.48,92
+Nigeria,NGA,Sub-Saharan Africa (excluding high income),victim,1,17.41,17
+Nigeria,NGA,Sub-Saharan Africa (excluding high income),victim,2,15.47,109
+Nigeria,NGA,Sub-Saharan Africa (excluding high income),victim,3,10.01,7
+Nigeria,NGA,Sub-Saharan Africa (excluding high income),victim,0,16.11,133
+Pakistan,PAK,South Asia,victim,1,11.23,48
+Pakistan,PAK,South Asia,victim,2,12.88,92
+Pakistan,PAK,South Asia,victim,3,0.0,17
+Pakistan,PAK,South Asia,victim,0,10.76,157
+Panama,PAN,High income,victim,1,5.65,30
+Panama,PAN,High income,victim,2,9.65,154
+Panama,PAN,High income,victim,3,6.59,42
+Panama,PAN,High income,victim,0,8.45,226
+Paraguay,PRY,Latin America & Caribbean (excluding high income),victim,1,12.78,100
+Paraguay,PRY,Latin America & Caribbean (excluding high income),victim,2,4.07,161
+Paraguay,PRY,Latin America & Caribbean (excluding high income),victim,3,4.28,72
+Paraguay,PRY,Latin America & Caribbean (excluding high income),victim,0,6.74,333
+Peru,PER,Latin America & Caribbean (excluding high income),victim,1,0.0,24
+Peru,PER,Latin America & Caribbean (excluding high income),victim,2,3.08,169
+Peru,PER,Latin America & Caribbean (excluding high income),victim,3,0.0,29
+Peru,PER,Latin America & Caribbean (excluding high income),victim,0,2.28,222
+Philippines,PHL,East Asia & Pacific (excluding high income),victim,1,2.59,66
+Philippines,PHL,East Asia & Pacific (excluding high income),victim,2,1.6,158
+Philippines,PHL,East Asia & Pacific (excluding high income),victim,3,5.39,29
+Philippines,PHL,East Asia & Pacific (excluding high income),victim,0,2.52,253
+Senegal,SEN,Sub-Saharan Africa (excluding high income),victim,1,19.31,130
+Senegal,SEN,Sub-Saharan Africa (excluding high income),victim,2,18.92,129
+Senegal,SEN,Sub-Saharan Africa (excluding high income),victim,3,33.84,17
+Senegal,SEN,Sub-Saharan Africa (excluding high income),victim,0,19.43,276
+Sierra Leone,SLE,Sub-Saharan Africa (excluding high income),victim,1,14.79,41
+Sierra Leone,SLE,Sub-Saharan Africa (excluding high income),victim,2,8.15,84
+Sierra Leone,SLE,Sub-Saharan Africa (excluding high income),victim,3,12.94,13
+Sierra Leone,SLE,Sub-Saharan Africa (excluding high income),victim,0,11.22,138
+South Africa,ZAF,Sub-Saharan Africa (excluding high income),victim,1,23.13,11
+South Africa,ZAF,Sub-Saharan Africa (excluding high income),victim,2,17.67,72
+South Africa,ZAF,Sub-Saharan Africa (excluding high income),victim,3,12.99,13
+South Africa,ZAF,Sub-Saharan Africa (excluding high income),victim,0,18.21,96
+Sri Lanka,LKA,South Asia,victim,1,0.0,5
+Sri Lanka,LKA,South Asia,victim,2,12.2,23
+Sri Lanka,LKA,South Asia,victim,3,,0
+Sri Lanka,LKA,South Asia,victim,0,10.92,28
+Tajikistan,TJK,Europe & Central Asia (excluding high income),victim,1,0.0,1
+Tajikistan,TJK,Europe & Central Asia (excluding high income),victim,2,8.65,11
+Tajikistan,TJK,Europe & Central Asia (excluding high income),victim,3,21.82,13
+Tajikistan,TJK,Europe & Central Asia (excluding high income),victim,0,13.42,25
+Tanzania,TZA,Sub-Saharan Africa (excluding high income),victim,1,3.91,371
+Tanzania,TZA,Sub-Saharan Africa (excluding high income),victim,2,2.57,224
+Tanzania,TZA,Sub-Saharan Africa (excluding high income),victim,3,3.93,15
+Tanzania,TZA,Sub-Saharan Africa (excluding high income),victim,0,3.56,610
+Thailand,THA,East Asia & Pacific (excluding high income),victim,1,1.66,144
+Thailand,THA,East Asia & Pacific (excluding high income),victim,2,6.44,104
+Thailand,THA,East Asia & Pacific (excluding high income),victim,3,0.0,41
+Thailand,THA,East Asia & Pacific (excluding high income),victim,0,3.02,289
+Togo,TGO,Sub-Saharan Africa (excluding high income),victim,1,13.31,61
+Togo,TGO,Sub-Saharan Africa (excluding high income),victim,2,9.13,131
+Togo,TGO,Sub-Saharan Africa (excluding high income),victim,3,19.69,19
+Togo,TGO,Sub-Saharan Africa (excluding high income),victim,0,12.25,211
+Tunisia,TUN,Middle East & North Africa (excluding high income),victim,1,0.0,12
+Tunisia,TUN,Middle East & North Africa (excluding high income),victim,2,4.76,28
+Tunisia,TUN,Middle East & North Africa (excluding high income),victim,3,0.0,8
+Tunisia,TUN,Middle East & North Africa (excluding high income),victim,0,2.16,48
+Turkiye,TUR,Europe & Central Asia (excluding high income),victim,1,0.0,13
+Turkiye,TUR,Europe & Central Asia (excluding high income),victim,2,19.89,101
+Turkiye,TUR,Europe & Central Asia (excluding high income),victim,3,0.0,65
+Turkiye,TUR,Europe & Central Asia (excluding high income),victim,0,11.84,179
+Uganda,UGA,Sub-Saharan Africa (excluding high income),victim,1,10.17,124
+Uganda,UGA,Sub-Saharan Africa (excluding high income),victim,2,7.02,279
+Uganda,UGA,Sub-Saharan Africa (excluding high income),victim,3,18.25,4
+Uganda,UGA,Sub-Saharan Africa (excluding high income),victim,0,8.49,407
+Uzbekistan,UZB,Europe & Central Asia (excluding high income),victim,1,6.13,4
+Uzbekistan,UZB,Europe & Central Asia (excluding high income),victim,2,4.56,17
+Uzbekistan,UZB,Europe & Central Asia (excluding high income),victim,3,8.9,7
+Uzbekistan,UZB,Europe & Central Asia (excluding high income),victim,0,5.73,28
+"Venezuela, RB",VEN,Latin America & Caribbean (excluding high income),victim,1,6.78,33
+"Venezuela, RB",VEN,Latin America & Caribbean (excluding high income),victim,2,4.25,131
+"Venezuela, RB",VEN,Latin America & Caribbean (excluding high income),victim,3,4.45,84
+"Venezuela, RB",VEN,Latin America & Caribbean (excluding high income),victim,0,4.86,248
+Viet Nam,VNM,East Asia & Pacific (excluding high income),victim,1,0.0,12
+Viet Nam,VNM,East Asia & Pacific (excluding high income),victim,2,3.77,51
+Viet Nam,VNM,East Asia & Pacific (excluding high income),victim,3,0.0,10
+Viet Nam,VNM,East Asia & Pacific (excluding high income),victim,0,2.68,73
+West Bank and Gaza,PSE,Middle East & North Africa (excluding high income),victim,1,10.08,18
+West Bank and Gaza,PSE,Middle East & North Africa (excluding high income),victim,2,1.79,55
+West Bank and Gaza,PSE,Middle East & North Africa (excluding high income),victim,3,4.93,16
+West Bank and Gaza,PSE,Middle East & North Africa (excluding high income),victim,0,3.97,89
+Zambia,ZMB,Sub-Saharan Africa (excluding high income),victim,1,8.1,95
+Zambia,ZMB,Sub-Saharan Africa (excluding high income),victim,2,7.59,362
+Zambia,ZMB,Sub-Saharan Africa (excluding high income),victim,3,4.14,102
+Zambia,ZMB,Sub-Saharan Africa (excluding high income),victim,0,7.54,559
+Zimbabwe,ZWE,Sub-Saharan Africa (excluding high income),victim,1,0.0,5
+Zimbabwe,ZWE,Sub-Saharan Africa (excluding high income),victim,2,0.0,27
+Zimbabwe,ZWE,Sub-Saharan Africa (excluding high income),victim,3,29.96,3
+Zimbabwe,ZWE,Sub-Saharan Africa (excluding high income),victim,0,2.48,35

@@ -1,0 +1,17 @@
+outcome,educ,rate,n
+protection,1,41.29,21296
+protection,2,71.29,34462
+protection,3,83.05,6987
+protection,0,59.24,62745
+pin_change,1,68.49,8607
+pin_change,2,89.35,23826
+pin_change,3,92.74,5652
+pin_change,0,83.29,38085
+exposure,1,19.22,21386
+exposure,2,23.02,34531
+exposure,3,27.1,7000
+exposure,0,21.73,62917
+victim,1,10.17,3929
+victim,2,7.71,8214
+victim,3,6.72,1826
+victim,0,8.56,13969
